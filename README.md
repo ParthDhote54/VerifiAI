@@ -53,11 +53,11 @@ python scripts/local_env.py
 docker compose up -d --build --wait
 ```
 
-Open [the local workspace](http://127.0.0.1:5173) and select **Try Interactive Demo**. To exercise live candidate recommendations on a disposable synthetic installation, run `python scripts/demo.py` to load the catalogue, then sign up from the workspace. The import script changes the bundled demonstration accounts. Compose binds the browser and business API to loopback. [Setup and provider modes](docs/operations/deployment-guide.md)
+Open [the local workspace](http://127.0.0.1:5173) and select **Try Interactive Demo**. To exercise live candidate recommendations on a fresh synthetic installation, run `python scripts/demo.py` to load the catalogue, then sign up from the workspace. If the sample listing dates have aged, run `python scripts/generate_catalogue.py` first in that demo checkout. The import changes the bundled demonstration accounts. Compose binds the browser and business API to loopback. [Setup and provider modes](docs/operations/deployment-guide.md)
 
 ### Reproduce the checks
 
-Run these before refreshing the sample dates or altering the frozen dataset. On Linux or macOS use `.venv/bin/python` in place of the Windows virtual environment command.
+Use a clean checkout with the frozen dataset. The challenge runner imports additional synthetic listings, so use a separate Compose project and database volume for the baseline demo. On Linux or macOS use `.venv/bin/python` in place of the Windows virtual environment command.
 
 ```powershell
 python -m venv .venv
