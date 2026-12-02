@@ -27,7 +27,7 @@ The catalogue, personas and evaluation cases are synthetic. Publicly documented 
 | Evidence tampering probes | 14/14 detected across two evidence paths |
 | Frozen evaluation coverage | 140 labelled scenarios and 30 ranking personas |
 
-On 14 held-out personas, hybrid reach was 28.57% Precision@10 versus 27.86% for PostgreSQL keyword search. The labelled fixture ceiling was 29.29%. The final validated pipeline recorded 97.55% NDCG@10 with 92.14% result coverage. The experiment and [correction record](docs/audit/public-engineering-audit.md) preserve the ranking ties, earlier failures and how the corrections were verified.
+On 14 held-out personas, hybrid search reached 28.57% Precision@10 and PostgreSQL keyword search reached 27.86%. The labelled fixture ceiling was 29.29%. The final validated pipeline recorded 97.55% NDCG@10 with 92.14% result coverage. The experiment and [correction record](docs/audit/public-engineering-audit.md) preserve the ranking ties, earlier failures and how the corrections were verified.
 
 ![Evaluation dashboard with retrieval rankings and measured metrics](docs/screenshots/evaluation-dashboard.png)
 

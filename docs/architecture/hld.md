@@ -1,6 +1,6 @@
 # High-level design
 
-The final deployment serves React through a same-origin nginx gateway. Evaluation runs persist under the intelligence schema and expose sanitized summaries through Spring's authorized API. [Evidence](explanation-evidence.md) · [Feedback](feedback-personalization.md) · [Deployment](../operations/deployment.md)
+The deployment serves React through a same-origin nginx gateway. Evaluation runs persist under the intelligence schema and expose summaries through Spring's authorized API. [Evidence](explanation-evidence.md) · [Feedback](feedback-personalization.md) · [Deployment](../operations/deployment-guide.md)
 
 ```mermaid
 flowchart LR
