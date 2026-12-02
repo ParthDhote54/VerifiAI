@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "verifiai-intelligence"
+version = "0.1.0"
+requires-python = ">=3.12,<3.15"
+dependencies = [
+  "fastapi==0.141.1",
+  "pydantic==2.13.4",
+  "uvicorn==0.52.1",
+  "SQLAlchemy==2.0.48",
+  "alembic==1.18.4",
+  "psycopg[binary]==3.3.3",
+  "openai==2.53.0",
+  "httpx==0.28.1",
+]
+
+[project.optional-dependencies]
+test = ["pytest==9.0.3"]
+local-embeddings = ["fastembed==0.9.1", "pillow==13.0.0"]
+
+[tool.setuptools.packages.find]
+include = ["app*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["postgres: requires an isolated PostgreSQL database with pgvector", "live: requires an explicitly configured live model"]

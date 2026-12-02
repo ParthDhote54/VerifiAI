@@ -1,0 +1,41 @@
+{
+  "model": "local:BAAI/bge-small-en-v1.5:384:v1",
+  "dimension": 384,
+  "packageVersions": {
+    "fastembed": "0.9.1",
+    "pillow": "13.0.0",
+    "onnxruntime": "1.32.0"
+  },
+  "artifacts": {
+    "models--qdrant--bge-small-en-v1.5-onnx-q": {
+      "revision": "aa8f8b060edb00e03bfdd08813a2949946c8ba55",
+      "onnxSha256": "51f1bd0addd6e859e42c2c8021a5e5461385bb676a649f4b269aa445449f2431"
+    }
+  },
+  "batchSize": 3,
+  "coldLoadAndBatchMs": 8327.05,
+  "warmBatchMs": 28.57,
+  "documentNorms": [
+    1.0000000464243843,
+    0.9999999701765068,
+    0.9999999844914873
+  ],
+  "queryNorms": [
+    0.9999999627406573,
+    1.0000000044001085
+  ],
+  "documentFingerprint": "2386bf37e2d474e066d379214c4a97dfb21f74c7041429f2eb430caa3d7bddd5",
+  "queryFingerprint": "17459d18c794460016edf48073c2704839b0469dc35c278b3eb790463896de8d",
+  "similarities": [
+    [
+      0.6728340363791091,
+      0.4679905923624252,
+      0.6269766111838307
+    ],
+    [
+      0.5552291844740002,
+      0.4675448694797945,
+      0.7312899602072359
+    ]
+  ]
+}

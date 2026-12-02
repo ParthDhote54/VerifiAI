@@ -1,0 +1,21 @@
+services:
+  business:
+    environment:
+      VERIFIAI_EMBEDDING_PROVIDER: local
+    depends_on:
+      intelligence:
+        condition: service_healthy
+  intelligence:
+    build:
+      args:
+        AI_EXTRAS: "[local-embeddings]"
+    environment:
+      VERIFIAI_EMBEDDING_PROVIDER: local
+      FASTEMBED_CACHE_PATH: /model-cache
+      HF_HUB_DISABLE_XET: "1"
+    volumes:
+      - model-cache:/model-cache
+    healthcheck:
+      start_period: 90s
+volumes:
+  model-cache:

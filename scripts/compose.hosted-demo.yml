@@ -1,0 +1,16 @@
+# Apply to a dedicated synthetic environment behind an approved HTTPS edge.
+services:
+  business:
+    environment:
+      VERIFIAI_HOSTED: 'true'
+      VERIFIAI_LOCAL_BASIC: 'false'
+      VERIFIAI_SECURE_COOKIE: 'true'
+      VERIFIAI_READ_ONLY: 'true'
+      VERIFIAI_ALLOWED_ORIGINS: ${VERIFIAI_ALLOWED_ORIGINS:?Specify the approved HTTPS demo origin}
+      VERIFIAI_PREFERENCE_PROVIDER: demo
+      VERIFIAI_EMBEDDING_PROVIDER: demo
+  intelligence:
+    environment:
+      VERIFIAI_PREFERENCE_PROVIDER: demo
+      VERIFIAI_EMBEDDING_PROVIDER: demo
+      OPENAI_API_KEY: ''

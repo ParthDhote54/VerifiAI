@@ -1,0 +1,7 @@
+# Candidate onboarding
+
+Choose **Sign Up** from the home page, enter a display name, username and confirmed password, then save an experience level and at least one technical skill. Use zero years for a fresher. Headline, education, background, work region and authorization are optional and editable. Registration creates the account and candidate profile together.
+
+Describe career requirements or use the backend internship example. **Preview preferences** shows the prospective hard requirements, flexible preferences, exclusions and conditional thresholds. A clarification leaves the existing rules unchanged. **Save proposed preferences** confirms the session-owned draft and its base version. Use **Correct** to adjust a rule or its strength before confirming the final preference version. Onboarding resumes from the stored step after refresh or sign-in. [Candidate workflow](../../frontend/src/candidate.tsx) · [Draft and confirmation endpoints](../../backend-spring/src/main/java/com/verifiai/preference/PreferenceApi.java)
+
+After confirmation, run recommendations and open the accepted, needs-verification and rejected result groups. Inspect claims and source revisions in the decision inspector. Feedback applies to the chosen opportunity unless the candidate explicitly asks to update a lasting preference. Older decisions retain their original preference version. [Onboarding browser test](../../frontend/browser/product.spec.ts)

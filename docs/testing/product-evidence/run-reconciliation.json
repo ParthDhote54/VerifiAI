@@ -1,0 +1,10 @@
+{
+  "isolatedProject": "verifiai-product-check",
+  "restartedWithPersistedRunningRows": true,
+  "openedExpiredDetail": false,
+  "expiredStatus": "FAILED",
+  "errorCode": "RUN_DEADLINE_EXCEEDED",
+  "activeStatus": "RUNNING",
+  "archivedRunUnchanged": true,
+  "singleFailureAuditAfterMultipleSchedulerPasses": true
+}

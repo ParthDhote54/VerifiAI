@@ -1,0 +1,15 @@
+{
+  "interruptedAt": "blocked INSERT",
+  "partialRows": 0,
+  "afterRetry": {
+    "indexed": 4,
+    "cached": 0
+  },
+  "repeated": {
+    "indexed": 0,
+    "cached": 4
+  },
+  "staleCode": "INDEX_OUT_OF_DATE",
+  "updatedVersionRetrieved": true,
+  "model": "local:BAAI/bge-small-en-v1.5:384:v1"
+}

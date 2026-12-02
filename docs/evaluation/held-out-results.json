@@ -1,0 +1,739 @@
+{
+  "id": "aeb5a5ad-f94b-48be-ba41-1bfc858ea090",
+  "datasetVersion": "elip-eval-2026-12-01-v1",
+  "datasetDigest": "d14c385dd7e8b36462277d2053243d69d1a0bb28434780ddbefedd4fd3985437",
+  "datasetType": "synthetic",
+  "metricVersion": "ranking-v1",
+  "split": "held-out",
+  "codeVersion": "c4b3dade4619a3f80b7b97048431214e3af7ce42-working-tree",
+  "startedAt": "2026-12-01T12:46:41.999701Z",
+  "completedAt": "2026-12-01T12:46:58.755205Z",
+  "status": "SUCCEEDED",
+  "scenarioCount": 14,
+  "k": 10,
+  "repeats": 3,
+  "warmup": true,
+  "embeddingModel": "local:BAAI/bge-small-en-v1.5:384:v1",
+  "rankingProfiles": {
+    "KEYWORD": "postgres-fts-v1",
+    "SEMANTIC": "cosine-v1",
+    "HYBRID": "hybrid-rrf-v1",
+    "HYBRID_IMPROVED": "hybrid-role-v2",
+    "VALIDATED": "hybrid-role-v2"
+  },
+  "rankingParameters": {
+    "KEYWORD": {},
+    "SEMANTIC": {
+      "semanticMinSimilarity": 0.4
+    },
+    "HYBRID": {
+      "semanticMinSimilarity": 0.4,
+      "retrieval": 0.65,
+      "skillOverlap": 0.15,
+      "preferenceMatch": 0.15,
+      "freshness": 0.05,
+      "rrfK": 60.0
+    },
+    "HYBRID_IMPROVED": {
+      "semanticMinSimilarity": 0.4,
+      "retrieval": 0.65,
+      "skillOverlap": 0.15,
+      "preferenceMatch": 0.15,
+      "freshness": 0.05,
+      "rrfK": 60.0,
+      "roleFit": 0.2
+    },
+    "VALIDATED": {
+      "semanticMinSimilarity": 0.4,
+      "retrieval": 0.65,
+      "skillOverlap": 0.15,
+      "preferenceMatch": 0.15,
+      "freshness": 0.05,
+      "rrfK": 60.0,
+      "roleFit": 0.2
+    }
+  },
+  "metrics": [
+    {
+      "configuration": "KEYWORD",
+      "precisionAtK": 0.2785714285714286,
+      "precisionReturned": 0.2785714285714286,
+      "recallAtK": 0.9575757575757575,
+      "ndcgAtK": 0.9440499287315071,
+      "mrr": 1.0,
+      "coverage": 0.9642857142857143,
+      "relevantCoverage": 1.0,
+      "emptyResultRate": 0.0,
+      "hardViolationRate": 0.0,
+      "unsupportedClaimRate": 0.0,
+      "medianLatencyMs": 37.5,
+      "p95LatencyMs": 80.0,
+      "medianRetrievalMs": 7.0,
+      "p95RetrievalMs": 14.0,
+      "errorRate": 0.0
+    },
+    {
+      "configuration": "SEMANTIC",
+      "precisionAtK": 0.25,
+      "precisionReturned": 0.25,
+      "recallAtK": 0.8952380952380953,
+      "ndcgAtK": 0.700061449723102,
+      "mrr": 0.7393939393939394,
+      "coverage": 1.0,
+      "relevantCoverage": 1.0,
+      "emptyResultRate": 0.0,
+      "hardViolationRate": 0.0,
+      "unsupportedClaimRate": 0.0,
+      "medianLatencyMs": 53.5,
+      "p95LatencyMs": 101.0,
+      "medianRetrievalMs": 18.5,
+      "p95RetrievalMs": 31.0,
+      "errorRate": 0.0
+    },
+    {
+      "configuration": "HYBRID",
+      "precisionAtK": 0.2857142857142857,
+      "precisionReturned": 0.2857142857142857,
+      "recallAtK": 0.9636363636363636,
+      "ndcgAtK": 0.958122217780845,
+      "mrr": 1.0,
+      "coverage": 1.0,
+      "relevantCoverage": 1.0,
+      "emptyResultRate": 0.0,
+      "hardViolationRate": 0.0,
+      "unsupportedClaimRate": 0.0,
+      "medianLatencyMs": 55.0,
+      "p95LatencyMs": 118.0,
+      "medianRetrievalMs": 23.5,
+      "p95RetrievalMs": 52.0,
+      "errorRate": 0.0
+    },
+    {
+      "configuration": "HYBRID_IMPROVED",
+      "precisionAtK": 0.2857142857142857,
+      "precisionReturned": 0.2857142857142857,
+      "recallAtK": 0.9636363636363636,
+      "ndcgAtK": 0.958122217780845,
+      "mrr": 1.0,
+      "coverage": 1.0,
+      "relevantCoverage": 1.0,
+      "emptyResultRate": 0.0,
+      "hardViolationRate": 0.0,
+      "unsupportedClaimRate": 0.0,
+      "medianLatencyMs": 54.0,
+      "p95LatencyMs": 142.0,
+      "medianRetrievalMs": 23.0,
+      "p95RetrievalMs": 52.0,
+      "errorRate": 0.0
+    },
+    {
+      "configuration": "VALIDATED",
+      "precisionAtK": 0.2857142857142857,
+      "precisionReturned": 0.3076923076923077,
+      "recallAtK": 0.9636363636363636,
+      "ndcgAtK": 0.975516494789844,
+      "mrr": 1.0,
+      "coverage": 0.9214285714285715,
+      "relevantCoverage": 1.0,
+      "emptyResultRate": 0.07142857142857142,
+      "hardViolationRate": 0.0,
+      "unsupportedClaimRate": 0.0,
+      "medianLatencyMs": 54.0,
+      "p95LatencyMs": 142.0,
+      "medianRetrievalMs": 23.0,
+      "p95RetrievalMs": 52.0,
+      "errorRate": 0.0
+    }
+  ],
+  "auxiliary": {
+    "extractionAccuracy": null,
+    "fieldPrecision": null,
+    "fieldRecall": null,
+    "operationAccuracy": null,
+    "negativePreferenceAccuracy": null,
+    "conditionalExceptionAccuracy": null,
+    "retentionAccuracy": null,
+    "ambiguityAccuracy": null,
+    "incorrectAcceptanceRate": null,
+    "incorrectRejectionRate": null,
+    "missingInformationAccuracy": null,
+    "conditionalDecisionAccuracy": null,
+    "supportedClaimRate": null,
+    "evidenceReferenceAccuracy": null,
+    "historicalConsistency": null,
+    "duplicatePrecision": null,
+    "duplicateRecall": null,
+    "fairnessConsistency": null,
+    "tokenUsage": null,
+    "estimatedCostUsd": null
+  },
+  "failures": [],
+  "regressions": [],
+  "cases": [
+    {
+      "id": "rank-hold-java-product",
+      "category": "RANKING",
+      "configuration": "KEYWORD",
+      "outcome": "MEASURED",
+      "expected": "Zero violations and 7 eligible relevant jobs",
+      "actual": "7 relevant and 0 violations in 10 returned: S-permanent S-unknown-eligibility S-unknown-company S-potential-copy S-undisclosed S-annual-stipend S-ctc S-backend J-145 S-pune"
+    },
+    {
+      "id": "rank-hold-java-product",
+      "category": "RANKING",
+      "configuration": "SEMANTIC",
+      "outcome": "MEASURED",
+      "expected": "Zero violations and 7 eligible relevant jobs",
+      "actual": "6 relevant and 0 violations in 10 returned: S-permanent S-unknown-eligibility S-unknown-company S-undisclosed S-annual-stipend S-ctc S-backend S-potential-copy S-pune J-193"
+    },
+    {
+      "id": "rank-hold-java-product",
+      "category": "RANKING",
+      "configuration": "HYBRID",
+      "outcome": "MEASURED",
+      "expected": "Zero violations and 7 eligible relevant jobs",
+      "actual": "7 relevant and 0 violations in 10 returned: S-permanent S-unknown-eligibility S-unknown-company S-undisclosed S-annual-stipend S-potential-copy S-ctc S-backend J-145 J-193"
+    },
+    {
+      "id": "rank-hold-java-product",
+      "category": "RANKING",
+      "configuration": "HYBRID_IMPROVED",
+      "outcome": "MEASURED",
+      "expected": "Zero violations and 7 eligible relevant jobs",
+      "actual": "7 relevant and 0 violations in 10 returned: S-permanent S-unknown-eligibility S-unknown-company S-undisclosed S-annual-stipend S-potential-copy S-ctc S-backend J-145 J-193"
+    },
+    {
+      "id": "rank-hold-java-product",
+      "category": "RANKING",
+      "configuration": "VALIDATED",
+      "outcome": "MEASURED",
+      "expected": "Zero violations and 7 eligible relevant jobs",
+      "actual": "7 relevant and 0 violations in 10 returned: S-permanent S-undisclosed S-annual-stipend S-potential-copy S-ctc S-backend J-145 J-089 J-025 S-pune"
+    },
+    {
+      "id": "rank-hold-fde-contract",
+      "category": "RANKING",
+      "configuration": "KEYWORD",
+      "outcome": "MEASURED",
+      "expected": "Zero violations and 0 eligible relevant jobs",
+      "actual": "0 relevant and 0 violations in 10 returned: J-202 J-186 J-184 J-183 J-013 J-227 J-134 J-006 J-103 J-214"
+    },
+    {
+      "id": "rank-hold-fde-contract",
+      "category": "RANKING",
+      "configuration": "SEMANTIC",
+      "outcome": "MEASURED",
+      "expected": "Zero violations and 0 eligible relevant jobs",
+      "actual": "0 relevant and 0 violations in 10 returned: J-202 J-186 J-134 J-013 J-006 J-206 J-214 J-183 J-184 J-103"
+    },
+    {
+      "id": "rank-hold-fde-contract",
+      "category": "RANKING",
+      "configuration": "HYBRID",
+      "outcome": "MEASURED",
+      "expected": "Zero violations and 0 eligible relevant jobs",
+      "actual": "0 relevant and 0 violations in 10 returned: J-202 J-186 J-183 J-184 J-013 J-006 J-134 J-214 J-227 J-206"
+    },
+    {
+      "id": "rank-hold-fde-contract",
+      "category": "RANKING",
+      "configuration": "HYBRID_IMPROVED",
+      "outcome": "MEASURED",
+      "expected": "Zero violations and 0 eligible relevant jobs",
+      "actual": "0 relevant and 0 violations in 10 returned: J-202 J-186 J-183 J-184 J-013 J-006 J-134 J-214 J-227 J-206"
+    },
+    {
+      "id": "rank-hold-fde-contract",
+      "category": "RANKING",
+      "configuration": "VALIDATED",
+      "outcome": "MEASURED",
+      "expected": "Zero violations and 0 eligible relevant jobs",
+      "actual": "0 relevant and 0 violations in 9 returned: J-183 J-184 J-013 J-006 J-134 J-214 J-227 J-206 J-103"
+    },
+    {
+      "id": "rank-hold-ml",
+      "category": "RANKING",
+      "configuration": "KEYWORD",
+      "outcome": "MEASURED",
+      "expected": "Zero violations and 1 eligible relevant jobs",
+      "actual": "1 relevant and 0 violations in 10 returned: J-011 J-163 J-043 J-235 J-219 J-171 J-058 J-178 J-089 J-108"
+    },
+    {
+      "id": "rank-hold-ml",
+      "category": "RANKING",
+      "configuration": "SEMANTIC",
+      "outcome": "MEASURED",
+      "expected": "Zero violations and 1 eligible relevant jobs",
+      "actual": "1 relevant and 0 violations in 10 returned: J-011 J-043 J-235 J-191 J-163 J-156 J-219 J-012 J-032 J-108"
+    },
+    {
+      "id": "rank-hold-ml",
+      "category": "RANKING",
+      "configuration": "HYBRID",
+      "outcome": "MEASURED",
+      "expected": "Zero violations and 1 eligible relevant jobs",
+      "actual": "1 relevant and 0 violations in 10 returned: J-011 J-163 J-043 J-235 J-219 J-171 J-108 J-191 J-156 S-permanent"
+    },
+    {
+      "id": "rank-hold-ml",
+      "category": "RANKING",
+      "configuration": "HYBRID_IMPROVED",
+      "outcome": "MEASURED",
+      "expected": "Zero violations and 1 eligible relevant jobs",
+      "actual": "1 relevant and 0 violations in 10 returned: J-011 J-163 J-043 J-235 J-219 J-171 J-108 J-191 J-156 S-permanent"
+    },
+    {
+      "id": "rank-hold-ml",
+      "category": "RANKING",
+      "configuration": "VALIDATED",
+      "outcome": "MEASURED",
+      "expected": "Zero violations and 1 eligible relevant jobs",
+      "actual": "1 relevant and 0 violations in 10 returned: J-011 J-163 J-219 J-171 J-108 J-191 J-156 S-permanent J-102 J-143"
+    },
+    {
+      "id": "rank-hold-nlp",
+      "category": "RANKING",
+      "configuration": "KEYWORD",
+      "outcome": "MEASURED",
+      "expected": "Zero violations and 4 eligible relevant jobs",
+      "actual": "4 relevant and 0 violations in 10 returned: J-123 J-147 J-083 J-075 J-107 S-ai J-067 J-132 J-228 J-224"
+    },
+    {
+      "id": "rank-hold-nlp",
+      "category": "RANKING",
+      "configuration": "SEMANTIC",
+      "outcome": "MEASURED",
+      "expected": "Zero violations and 4 eligible relevant jobs",
+      "actual": "4 relevant and 0 violations in 10 returned: J-147 J-083 S-ai J-075 J-123 J-067 J-107 J-018 J-228 J-073"
+    },
+    {
+      "id": "rank-hold-nlp",
+      "category": "RANKING",
+      "configuration": "HYBRID",
+      "outcome": "MEASURED",
+      "expected": "Zero violations and 4 eligible relevant jobs",
+      "actual": "4 relevant and 0 violations in 10 returned: J-083 J-123 J-147 J-075 S-ai J-107 J-067 J-228 J-175 S-unknown-eligibility"
+    },
+    {
+      "id": "rank-hold-nlp",
+      "category": "RANKING",
+      "configuration": "HYBRID_IMPROVED",
+      "outcome": "MEASURED",
+      "expected": "Zero violations and 4 eligible relevant jobs",
+      "actual": "4 relevant and 0 violations in 10 returned: J-083 J-123 J-147 J-075 S-ai J-107 J-067 J-228 J-175 S-unknown-eligibility"
+    },
+    {
+      "id": "rank-hold-nlp",
+      "category": "RANKING",
+      "configuration": "VALIDATED",
+      "outcome": "MEASURED",
+      "expected": "Zero violations and 4 eligible relevant jobs",
+      "actual": "4 relevant and 0 violations in 10 returned: J-083 J-123 J-147 J-075 S-ai J-107 J-067 J-228 J-175 S-pune"
+    },
+    {
+      "id": "rank-hold-analytics",
+      "category": "RANKING",
+      "configuration": "KEYWORD",
+      "outcome": "MEASURED",
+      "expected": "Zero violations and 7 eligible relevant jobs",
+      "actual": "7 relevant and 0 violations in 10 returned: J-092 J-036 J-060 J-148 J-116 J-140 J-228 J-108 J-004 J-044"
+    },
+    {
+      "id": "rank-hold-analytics",
+      "category": "RANKING",
+      "configuration": "SEMANTIC",
+      "outcome": "MEASURED",
+      "expected": "Zero violations and 7 eligible relevant jobs",
+      "actual": "6 relevant and 0 violations in 10 returned: J-092 J-148 J-116 J-156 J-036 J-060 J-044 J-228 J-068 J-004"
+    },
+    {
+      "id": "rank-hold-analytics",
+      "category": "RANKING",
+      "configuration": "HYBRID",
+      "outcome": "MEASURED",
+      "expected": "Zero violations and 7 eligible relevant jobs",
+      "actual": "7 relevant and 0 violations in 10 returned: J-092 J-148 J-116 J-036 J-060 J-140 J-228 J-156 J-108 J-004"
+    },
+    {
+      "id": "rank-hold-analytics",
+      "category": "RANKING",
+      "configuration": "HYBRID_IMPROVED",
+      "outcome": "MEASURED",
+      "expected": "Zero violations and 7 eligible relevant jobs",
+      "actual": "7 relevant and 0 violations in 10 returned: J-092 J-148 J-116 J-036 J-060 J-140 J-228 J-156 J-108 J-004"
+    },
+    {
+      "id": "rank-hold-analytics",
+      "category": "RANKING",
+      "configuration": "VALIDATED",
+      "outcome": "MEASURED",
+      "expected": "Zero violations and 7 eligible relevant jobs",
+      "actual": "7 relevant and 0 violations in 10 returned: J-092 J-148 J-116 J-036 J-060 J-140 J-228 J-156 J-108 J-004"
+    },
+    {
+      "id": "rank-hold-fresher",
+      "category": "RANKING",
+      "configuration": "KEYWORD",
+      "outcome": "MEASURED",
+      "expected": "Zero violations and 1 eligible relevant jobs",
+      "actual": "1 relevant and 0 violations in 10 returned: J-072 S-permanent J-058 J-017 J-047 J-194 J-002 J-178 J-108 J-144"
+    },
+    {
+      "id": "rank-hold-fresher",
+      "category": "RANKING",
+      "configuration": "SEMANTIC",
+      "outcome": "MEASURED",
+      "expected": "Zero violations and 1 eligible relevant jobs",
+      "actual": "1 relevant and 0 violations in 10 returned: S-permanent J-144 J-058 J-029 J-015 J-108 J-017 J-191 J-025 J-072"
+    },
+    {
+      "id": "rank-hold-fresher",
+      "category": "RANKING",
+      "configuration": "HYBRID",
+      "outcome": "MEASURED",
+      "expected": "Zero violations and 1 eligible relevant jobs",
+      "actual": "1 relevant and 0 violations in 10 returned: J-072 J-144 S-permanent J-058 J-017 J-194 J-047 J-108 J-002 J-178"
+    },
+    {
+      "id": "rank-hold-fresher",
+      "category": "RANKING",
+      "configuration": "HYBRID_IMPROVED",
+      "outcome": "MEASURED",
+      "expected": "Zero violations and 1 eligible relevant jobs",
+      "actual": "1 relevant and 0 violations in 10 returned: J-072 J-144 S-permanent J-058 J-017 J-194 J-047 J-108 J-002 J-178"
+    },
+    {
+      "id": "rank-hold-fresher",
+      "category": "RANKING",
+      "configuration": "VALIDATED",
+      "outcome": "MEASURED",
+      "expected": "Zero violations and 1 eligible relevant jobs",
+      "actual": "1 relevant and 0 violations in 10 returned: J-072 S-permanent J-058 J-017 J-194 J-047 J-108 J-002 J-178 J-015"
+    },
+    {
+      "id": "rank-hold-mobile",
+      "category": "RANKING",
+      "configuration": "KEYWORD",
+      "outcome": "MEASURED",
+      "expected": "Zero violations and 0 eligible relevant jobs",
+      "actual": "0 relevant and 0 violations in 10 returned: J-080 J-184 J-008 J-072 J-176 J-224 J-089 J-144 J-041 J-024"
+    },
+    {
+      "id": "rank-hold-mobile",
+      "category": "RANKING",
+      "configuration": "SEMANTIC",
+      "outcome": "MEASURED",
+      "expected": "Zero violations and 0 eligible relevant jobs",
+      "actual": "0 relevant and 0 violations in 10 returned: J-176 J-127 J-025 J-202 J-149 J-210 J-061 J-031 J-043 J-169"
+    },
+    {
+      "id": "rank-hold-mobile",
+      "category": "RANKING",
+      "configuration": "HYBRID",
+      "outcome": "MEASURED",
+      "expected": "Zero violations and 0 eligible relevant jobs",
+      "actual": "0 relevant and 0 violations in 10 returned: J-176 J-080 J-224 J-072 J-160 J-144 J-168 J-008 J-184 J-088"
+    },
+    {
+      "id": "rank-hold-mobile",
+      "category": "RANKING",
+      "configuration": "HYBRID_IMPROVED",
+      "outcome": "MEASURED",
+      "expected": "Zero violations and 0 eligible relevant jobs",
+      "actual": "0 relevant and 0 violations in 10 returned: J-176 J-080 J-224 J-072 J-160 J-144 J-168 J-008 J-184 J-088"
+    },
+    {
+      "id": "rank-hold-mobile",
+      "category": "RANKING",
+      "configuration": "VALIDATED",
+      "outcome": "MEASURED",
+      "expected": "Zero violations and 0 eligible relevant jobs",
+      "actual": "0 relevant and 0 violations in 10 returned: J-176 J-080 J-224 J-072 J-160 J-144 J-168 J-008 J-184 J-024"
+    },
+    {
+      "id": "rank-hold-remote",
+      "category": "RANKING",
+      "configuration": "KEYWORD",
+      "outcome": "MEASURED",
+      "expected": "Zero violations and 0 eligible relevant jobs",
+      "actual": "0 relevant and 0 violations in 5 returned: J-184 J-089 J-041 J-049 J-213"
+    },
+    {
+      "id": "rank-hold-remote",
+      "category": "RANKING",
+      "configuration": "SEMANTIC",
+      "outcome": "MEASURED",
+      "expected": "Zero violations and 0 eligible relevant jobs",
+      "actual": "0 relevant and 0 violations in 10 returned: J-166 J-089 J-075 J-143 J-055 J-049 J-223 J-158 J-005 S-ai"
+    },
+    {
+      "id": "rank-hold-remote",
+      "category": "RANKING",
+      "configuration": "HYBRID",
+      "outcome": "MEASURED",
+      "expected": "Zero violations and 0 eligible relevant jobs",
+      "actual": "0 relevant and 0 violations in 10 returned: J-184 J-089 J-049 J-213 J-041 J-143 J-166 S-ai J-223 J-055"
+    },
+    {
+      "id": "rank-hold-remote",
+      "category": "RANKING",
+      "configuration": "HYBRID_IMPROVED",
+      "outcome": "MEASURED",
+      "expected": "Zero violations and 0 eligible relevant jobs",
+      "actual": "0 relevant and 0 violations in 10 returned: J-184 J-089 J-049 J-213 J-041 J-143 J-166 S-ai J-223 J-055"
+    },
+    {
+      "id": "rank-hold-remote",
+      "category": "RANKING",
+      "configuration": "VALIDATED",
+      "outcome": "MEASURED",
+      "expected": "Zero violations and 0 eligible relevant jobs",
+      "actual": "0 relevant and 0 violations in 0 returned: "
+    },
+    {
+      "id": "rank-hold-hyderabad",
+      "category": "RANKING",
+      "configuration": "KEYWORD",
+      "outcome": "MEASURED",
+      "expected": "Zero violations and 3 eligible relevant jobs",
+      "actual": "3 relevant and 0 violations in 10 returned: J-072 J-176 J-193 J-224 J-041 J-169 J-136 J-065 J-074 J-202"
+    },
+    {
+      "id": "rank-hold-hyderabad",
+      "category": "RANKING",
+      "configuration": "SEMANTIC",
+      "outcome": "MEASURED",
+      "expected": "Zero violations and 3 eligible relevant jobs",
+      "actual": "2 relevant and 0 violations in 10 returned: J-169 J-193 J-224 J-202 J-136 J-065 J-041 J-176 J-173 J-029"
+    },
+    {
+      "id": "rank-hold-hyderabad",
+      "category": "RANKING",
+      "configuration": "HYBRID",
+      "outcome": "MEASURED",
+      "expected": "Zero violations and 3 eligible relevant jobs",
+      "actual": "3 relevant and 0 violations in 10 returned: J-176 J-072 J-224 J-193 J-136 J-041 J-169 J-065 J-202 J-074"
+    },
+    {
+      "id": "rank-hold-hyderabad",
+      "category": "RANKING",
+      "configuration": "HYBRID_IMPROVED",
+      "outcome": "MEASURED",
+      "expected": "Zero violations and 3 eligible relevant jobs",
+      "actual": "3 relevant and 0 violations in 10 returned: J-176 J-072 J-224 J-193 J-136 J-041 J-169 J-065 J-202 J-074"
+    },
+    {
+      "id": "rank-hold-hyderabad",
+      "category": "RANKING",
+      "configuration": "VALIDATED",
+      "outcome": "MEASURED",
+      "expected": "Zero violations and 3 eligible relevant jobs",
+      "actual": "3 relevant and 0 violations in 10 returned: J-176 J-072 J-224 J-041 J-074 J-055 J-173 J-066 J-067 J-029"
+    },
+    {
+      "id": "rank-hold-pay",
+      "category": "RANKING",
+      "configuration": "KEYWORD",
+      "outcome": "MEASURED",
+      "expected": "Zero violations and 3 eligible relevant jobs",
+      "actual": "3 relevant and 0 violations in 10 returned: S-ai J-123 J-067 J-075 J-175 J-068 J-082 J-224 J-137 J-074"
+    },
+    {
+      "id": "rank-hold-pay",
+      "category": "RANKING",
+      "configuration": "SEMANTIC",
+      "outcome": "MEASURED",
+      "expected": "Zero violations and 3 eligible relevant jobs",
+      "actual": "3 relevant and 0 violations in 10 returned: S-ai J-067 J-123 J-075 J-175 J-073 J-228 J-082 S-unknown-eligibility S-unknown-company"
+    },
+    {
+      "id": "rank-hold-pay",
+      "category": "RANKING",
+      "configuration": "HYBRID",
+      "outcome": "MEASURED",
+      "expected": "Zero violations and 3 eligible relevant jobs",
+      "actual": "3 relevant and 0 violations in 10 returned: S-ai J-067 J-123 J-075 J-175 J-082 J-068 S-unknown-eligibility S-unknown-company S-undisclosed"
+    },
+    {
+      "id": "rank-hold-pay",
+      "category": "RANKING",
+      "configuration": "HYBRID_IMPROVED",
+      "outcome": "MEASURED",
+      "expected": "Zero violations and 3 eligible relevant jobs",
+      "actual": "3 relevant and 0 violations in 10 returned: S-ai J-067 J-123 J-075 J-175 J-082 J-068 S-unknown-eligibility S-unknown-company S-undisclosed"
+    },
+    {
+      "id": "rank-hold-pay",
+      "category": "RANKING",
+      "configuration": "VALIDATED",
+      "outcome": "MEASURED",
+      "expected": "Zero violations and 3 eligible relevant jobs",
+      "actual": "3 relevant and 0 violations in 10 returned: S-ai J-067 J-075 J-175 S-unknown-company S-annual-stipend J-041 S-potential-copy J-073 S-backend"
+    },
+    {
+      "id": "rank-hold-salary",
+      "category": "RANKING",
+      "configuration": "KEYWORD",
+      "outcome": "MEASURED",
+      "expected": "Zero violations and 1 eligible relevant jobs",
+      "actual": "1 relevant and 0 violations in 10 returned: J-225 S-permanent J-017 J-089 J-108 J-090 J-004 J-012 J-053 J-117"
+    },
+    {
+      "id": "rank-hold-salary",
+      "category": "RANKING",
+      "configuration": "SEMANTIC",
+      "outcome": "MEASURED",
+      "expected": "Zero violations and 1 eligible relevant jobs",
+      "actual": "1 relevant and 0 violations in 10 returned: S-permanent J-017 J-156 J-089 J-225 J-108 J-012 J-029 J-090 J-045"
+    },
+    {
+      "id": "rank-hold-salary",
+      "category": "RANKING",
+      "configuration": "HYBRID",
+      "outcome": "MEASURED",
+      "expected": "Zero violations and 1 eligible relevant jobs",
+      "actual": "1 relevant and 0 violations in 10 returned: J-225 S-permanent J-017 J-089 J-108 J-156 J-012 J-090 J-045 J-004"
+    },
+    {
+      "id": "rank-hold-salary",
+      "category": "RANKING",
+      "configuration": "HYBRID_IMPROVED",
+      "outcome": "MEASURED",
+      "expected": "Zero violations and 1 eligible relevant jobs",
+      "actual": "1 relevant and 0 violations in 10 returned: J-225 S-permanent J-017 J-089 J-108 J-156 J-012 J-090 J-045 J-004"
+    },
+    {
+      "id": "rank-hold-salary",
+      "category": "RANKING",
+      "configuration": "VALIDATED",
+      "outcome": "MEASURED",
+      "expected": "Zero violations and 1 eligible relevant jobs",
+      "actual": "1 relevant and 0 violations in 10 returned: J-225 J-089 J-156 J-012 J-072 J-163 J-014 J-087 J-079 J-048"
+    },
+    {
+      "id": "rank-hold-climate",
+      "category": "RANKING",
+      "configuration": "KEYWORD",
+      "outcome": "MEASURED",
+      "expected": "Zero violations and 1 eligible relevant jobs",
+      "actual": "1 relevant and 0 violations in 10 returned: J-197 J-210 J-074 J-123 J-127 J-191 J-110 J-047 J-140 J-228"
+    },
+    {
+      "id": "rank-hold-climate",
+      "category": "RANKING",
+      "configuration": "SEMANTIC",
+      "outcome": "MEASURED",
+      "expected": "Zero violations and 1 eligible relevant jobs",
+      "actual": "1 relevant and 0 violations in 10 returned: J-210 J-197 J-127 J-191 J-223 J-110 J-074 J-043 J-228 J-140"
+    },
+    {
+      "id": "rank-hold-climate",
+      "category": "RANKING",
+      "configuration": "HYBRID",
+      "outcome": "MEASURED",
+      "expected": "Zero violations and 1 eligible relevant jobs",
+      "actual": "1 relevant and 0 violations in 10 returned: J-197 J-210 J-127 J-110 J-191 J-074 J-123 J-140 J-223 J-228"
+    },
+    {
+      "id": "rank-hold-climate",
+      "category": "RANKING",
+      "configuration": "HYBRID_IMPROVED",
+      "outcome": "MEASURED",
+      "expected": "Zero violations and 1 eligible relevant jobs",
+      "actual": "1 relevant and 0 violations in 10 returned: J-197 J-210 J-127 J-110 J-191 J-074 J-123 J-140 J-223 J-228"
+    },
+    {
+      "id": "rank-hold-climate",
+      "category": "RANKING",
+      "configuration": "VALIDATED",
+      "outcome": "MEASURED",
+      "expected": "Zero violations and 1 eligible relevant jobs",
+      "actual": "1 relevant and 0 violations in 10 returned: J-197 J-210 J-127 J-110 J-191 J-074 J-123 J-140 J-223 J-228"
+    },
+    {
+      "id": "rank-hold-company-exception",
+      "category": "RANKING",
+      "configuration": "KEYWORD",
+      "outcome": "MEASURED",
+      "expected": "Zero violations and 3 eligible relevant jobs",
+      "actual": "3 relevant and 0 violations in 10 returned: J-066 J-082 S-pune J-068 J-010 J-074 J-018 J-228 J-132 J-186"
+    },
+    {
+      "id": "rank-hold-company-exception",
+      "category": "RANKING",
+      "configuration": "SEMANTIC",
+      "outcome": "MEASURED",
+      "expected": "Zero violations and 3 eligible relevant jobs",
+      "actual": "3 relevant and 0 violations in 10 returned: J-066 J-082 J-068 J-169 J-228 S-pune J-137 J-005 J-149 J-010"
+    },
+    {
+      "id": "rank-hold-company-exception",
+      "category": "RANKING",
+      "configuration": "HYBRID",
+      "outcome": "MEASURED",
+      "expected": "Zero violations and 3 eligible relevant jobs",
+      "actual": "3 relevant and 0 violations in 10 returned: J-066 J-082 J-068 J-228 S-pune J-010 J-074 J-018 J-132 J-169"
+    },
+    {
+      "id": "rank-hold-company-exception",
+      "category": "RANKING",
+      "configuration": "HYBRID_IMPROVED",
+      "outcome": "MEASURED",
+      "expected": "Zero violations and 3 eligible relevant jobs",
+      "actual": "3 relevant and 0 violations in 10 returned: J-066 J-082 J-068 J-228 S-pune J-010 J-074 J-018 J-132 J-186"
+    },
+    {
+      "id": "rank-hold-company-exception",
+      "category": "RANKING",
+      "configuration": "VALIDATED",
+      "outcome": "MEASURED",
+      "expected": "Zero violations and 3 eligible relevant jobs",
+      "actual": "3 relevant and 0 violations in 10 returned: J-066 J-068 J-228 S-pune J-010 J-074 J-018 J-061 J-149 J-005"
+    },
+    {
+      "id": "rank-hold-portfolio",
+      "category": "RANKING",
+      "configuration": "KEYWORD",
+      "outcome": "MEASURED",
+      "expected": "Zero violations and 15 eligible relevant jobs",
+      "actual": "8 relevant and 0 violations in 10 returned: J-210 J-146 J-066 J-108 J-163 S-pune J-004 J-043 J-044 J-068"
+    },
+    {
+      "id": "rank-hold-portfolio",
+      "category": "RANKING",
+      "configuration": "SEMANTIC",
+      "outcome": "MEASURED",
+      "expected": "Zero violations and 15 eligible relevant jobs",
+      "actual": "7 relevant and 0 violations in 10 returned: J-210 J-066 J-146 J-043 J-163 J-011 S-ai J-123 S-pune J-191"
+    },
+    {
+      "id": "rank-hold-portfolio",
+      "category": "RANKING",
+      "configuration": "HYBRID",
+      "outcome": "MEASURED",
+      "expected": "Zero violations and 15 eligible relevant jobs",
+      "actual": "9 relevant and 0 violations in 10 returned: J-210 J-146 J-066 J-163 J-108 J-043 S-ai J-123 J-068 J-044"
+    },
+    {
+      "id": "rank-hold-portfolio",
+      "category": "RANKING",
+      "configuration": "HYBRID_IMPROVED",
+      "outcome": "MEASURED",
+      "expected": "Zero violations and 15 eligible relevant jobs",
+      "actual": "9 relevant and 0 violations in 10 returned: J-210 J-146 J-066 J-163 J-108 J-043 S-ai J-123 J-068 J-044"
+    },
+    {
+      "id": "rank-hold-portfolio",
+      "category": "RANKING",
+      "configuration": "VALIDATED",
+      "outcome": "MEASURED",
+      "expected": "Zero violations and 15 eligible relevant jobs",
+      "actual": "9 relevant and 0 violations in 10 returned: J-210 J-146 J-066 J-163 J-108 S-ai J-123 J-068 J-044 S-pune"
+    }
+  ],
+  "runnerEnvironment": {
+    "os": "Windows-11-10.0.26300-SP0",
+    "python": "3.14.2",
+    "machine": "AMD64"
+  }
+}

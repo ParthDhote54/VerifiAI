@@ -1,0 +1,13 @@
+{
+  "primaryBeforeV6": {
+    "restoredIntoDisposableProject": true,
+    "matchingTableCountsAndDigests": 12
+  },
+  "isolatedAfterV6": {
+    "restoredIntoDisposableProject": true,
+    "matchingTableCountsAndDigests": 13,
+    "identityTableIncluded": true,
+    "restoredIdentityCount": 6,
+    "dataType": "synthetic"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "sourceType": "synthetic",
+  "review": "AI-assisted audit labels assigned before replay, with no human review",
+  "asOf": "2026-12-01T12:00:00Z",
+  "jobs": [
+    {"key":"atlas","title":"Integration platform intern","description":"Maintain versioned HTTP endpoints and build asynchronous JVM services for partner databases.","role":"SOFTWARE","employmentType":"INTERNSHIP","minYears":0,"stipend":65000},
+    {"key":"beacon","title":"Service infrastructure intern","description":"Implement REST APIs, review database migrations, and maintain Java web services.","role":"BACKEND","employmentType":"INTERNSHIP","minYears":0,"stipend":65000},
+    {"key":"crescent","title":"Cloud platform systems intern","description":"Build distributed request handlers and persistence adapters on the JVM.","role":"SOFTWARE","employmentType":"INTERNSHIP","minYears":0,"stipend":69000},
+    {"key":"dune","title":"Senior API lead","description":"Lead backend engineering for Java and Spring Boot services across the platform.","role":"BACKEND","employmentType":"FULL_TIME","minYears":5,"stipend":95000},
+    {"key":"ember","title":"Application protocol intern","description":"Design Java REST services, maintain HTTP API contracts, and fix integration failures.","role":"BACKEND","employmentType":"INTERNSHIP","minYears":0,"stipend":null},
+    {"key":"flint","title":"Customer automation intern","description":"Deploy conversational assistants for partner teams and evaluate tool execution.","role":"FORWARD_DEPLOYED","employmentType":"INTERNSHIP","minYears":0,"stipend":72000},
+    {"key":"grove","title":"Applied machine learning intern","description":"Connect language models to operational workflows and measure retrieval quality on support conversations.","role":"AI_ML","employmentType":"INTERNSHIP","minYears":0,"stipend":66000},
+    {"key":"harbor","title":"Product integration intern","description":"Prototype AI assistants with customer engineers and monitor model responses after deployment.","role":"FORWARD_DEPLOYED","employmentType":"INTERNSHIP","minYears":0,"stipend":70000},
+    {"key":"islet","title":"Solutions integration intern","description":"Build customer-facing integrations for an LLM assistant and observe evaluation failures.","role":"FORWARD_DEPLOYED","employmentType":"INTERNSHIP","minYears":0,"stipend":40000},
+    {"key":"jade","title":"Web design intern","description":"Create visual designs for an AI product. Java is a bonus, with no service development in this role.","role":"FRONTEND","employmentType":"INTERNSHIP","minYears":0,"stipend":68000},
+    {"key":"kestrel","title":"Research data analyst intern","description":"Prepare survey reports and dashboards for product research.","role":"DATA","employmentType":"INTERNSHIP","minYears":0,"stipend":62000},
+    {"key":"linen","title":"Backend systems intern","description":"Maintain Kotlin microservices and asynchronous event queues for a billing platform.","role":"BACKEND","employmentType":"INTERNSHIP","minYears":1,"stipend":74000}
+  ],
+  "personas": [
+    {"id":"api-systems-fresher","query":"Java API development","grades":{"atlas":2,"beacon":2,"crescent":1}},
+    {"id":"applied-ai-fresher","query":"customer-facing AI implementation","grades":{"flint":2,"grove":1,"harbor":2}}
+  ],
+  "expectedRejected":["dune","islet","linen"],
+  "expectedUncertain":["ember"]
+}

@@ -1,0 +1,1350 @@
+{
+  "profile": {
+    "skills": [
+      "java",
+      "spring boot",
+      "sql"
+    ],
+    "experienceYears": 0
+  },
+  "provider": "DETERMINISTIC",
+  "before": {
+    "message": "I want backend or Forward Deployed Engineering internships at product companies or funded startups. I require a minimum stipend of ₹25,000 per month. I am a fresher. I prefer Bengaluru, but remote work is also acceptable. Avoid service-based companies unless they offer at least ₹50,000 per month.",
+    "rules": [
+      {
+        "field": "ROLE",
+        "strength": "PREFERRED",
+        "values": [
+          "BACKEND",
+          "FORWARD_DEPLOYED"
+        ],
+        "compensation": null
+      },
+      {
+        "field": "EMPLOYMENT_TYPE",
+        "strength": "REQUIRED",
+        "values": [
+          "INTERNSHIP"
+        ],
+        "compensation": null
+      },
+      {
+        "field": "COMPANY_TYPE",
+        "strength": "PREFERRED",
+        "values": [
+          "FUNDED_STARTUP",
+          "PRODUCT"
+        ],
+        "compensation": null
+      },
+      {
+        "field": "COMPENSATION",
+        "strength": "REQUIRED",
+        "values": [],
+        "compensation": {
+          "amount": 25000,
+          "currency": "INR",
+          "period": "MONTHLY",
+          "kind": "STIPEND"
+        }
+      },
+      {
+        "field": "EXPERIENCE_LEVEL",
+        "strength": "REQUIRED",
+        "values": [
+          "ENTRY_LEVEL"
+        ],
+        "compensation": null
+      },
+      {
+        "field": "LOCATION",
+        "strength": "PREFERRED",
+        "values": [
+          "bengaluru"
+        ],
+        "compensation": null
+      },
+      {
+        "field": "REMOTE_WORK",
+        "strength": "PREFERRED",
+        "values": [
+          "REMOTE"
+        ],
+        "compensation": null
+      },
+      {
+        "field": "COMPANY_TYPE",
+        "strength": "CONDITIONAL",
+        "values": [
+          "SERVICE"
+        ],
+        "compensation": {
+          "amount": 50000,
+          "currency": "INR",
+          "period": "MONTHLY",
+          "kind": "STIPEND"
+        }
+      }
+    ],
+    "preferenceVersion": 15,
+    "recordedAt": "2026-12-01T18:36:45.802872Z",
+    "embeddingModel": "local:BAAI/bge-small-en-v1.5:384:v1",
+    "counts": {
+      "accepted": 19,
+      "needsVerification": 33,
+      "rejected": 215
+    },
+    "jobs": [
+      {
+        "title": "Backend Engineering Intern",
+        "source": "S-backend",
+        "outcome": "ACCEPTED",
+        "claims": [
+          {
+            "id": "claim-1",
+            "type": "REQUIREMENT_MET",
+            "text": "The recorded expiry was after the time of this run.",
+            "jobField": "expiresAt",
+            "preferenceField": null,
+            "evidence": [
+              {
+                "field": "expiresAt",
+                "value": "2026-12-31T00:00:00Z",
+                "jobId": "efa69c9d-7999-4a64-836a-9ad636c941d4",
+                "source": "verifiai-synthetic",
+                "sourceId": "S-backend",
+                "sourceVersion": "af14ed36dd152562c7c4ba2457d33ade1a621a67e9e8d0f66a3094262f606aa7@2026-12-01T17:44:57.646086Z",
+                "verificationStatus": "VERIFIED"
+              }
+            ]
+          },
+          {
+            "id": "claim-2",
+            "type": "REQUIREMENT_MET",
+            "text": "The recorded minimum experience satisfies a required check.",
+            "jobField": "minYears",
+            "preferenceField": "EXPERIENCE_LEVEL",
+            "evidence": [
+              {
+                "field": "minYears",
+                "value": 0,
+                "jobId": "efa69c9d-7999-4a64-836a-9ad636c941d4",
+                "source": "verifiai-synthetic",
+                "sourceId": "S-backend",
+                "sourceVersion": "af14ed36dd152562c7c4ba2457d33ade1a621a67e9e8d0f66a3094262f606aa7@2026-12-01T17:44:57.646086Z",
+                "verificationStatus": "VERIFIED"
+              }
+            ]
+          },
+          {
+            "id": "claim-3",
+            "type": "PREFERENCE_MATCH",
+            "text": "The recorded role matches a flexible preference.",
+            "jobField": "role",
+            "preferenceField": "ROLE",
+            "evidence": [
+              {
+                "field": "role",
+                "value": "BACKEND",
+                "jobId": "efa69c9d-7999-4a64-836a-9ad636c941d4",
+                "source": "verifiai-synthetic",
+                "sourceId": "S-backend",
+                "sourceVersion": "af14ed36dd152562c7c4ba2457d33ade1a621a67e9e8d0f66a3094262f606aa7@2026-12-01T17:44:57.646086Z",
+                "verificationStatus": "VERIFIED"
+              }
+            ]
+          },
+          {
+            "id": "claim-4",
+            "type": "REQUIREMENT_MET",
+            "text": "The recorded employment type satisfies a required check.",
+            "jobField": "employmentType",
+            "preferenceField": "EMPLOYMENT_TYPE",
+            "evidence": [
+              {
+                "field": "employmentType",
+                "value": "INTERNSHIP",
+                "jobId": "efa69c9d-7999-4a64-836a-9ad636c941d4",
+                "source": "verifiai-synthetic",
+                "sourceId": "S-backend",
+                "sourceVersion": "af14ed36dd152562c7c4ba2457d33ade1a621a67e9e8d0f66a3094262f606aa7@2026-12-01T17:44:57.646086Z",
+                "verificationStatus": "VERIFIED"
+              }
+            ]
+          },
+          {
+            "id": "claim-5",
+            "type": "PREFERENCE_MATCH",
+            "text": "The recorded company category matches a flexible preference.",
+            "jobField": "companyType",
+            "preferenceField": "COMPANY_TYPE",
+            "evidence": [
+              {
+                "field": "companyType",
+                "value": "PRODUCT",
+                "jobId": "efa69c9d-7999-4a64-836a-9ad636c941d4",
+                "source": "verifiai-synthetic",
+                "sourceId": "S-backend",
+                "sourceVersion": "af14ed36dd152562c7c4ba2457d33ade1a621a67e9e8d0f66a3094262f606aa7@2026-12-01T17:44:57.646086Z",
+                "verificationStatus": "VERIFIED"
+              }
+            ]
+          },
+          {
+            "id": "claim-6",
+            "type": "REQUIREMENT_MET",
+            "text": "Recorded compensation of INR 40000 monthly stipend meets your minimum.",
+            "jobField": "compensation",
+            "preferenceField": "COMPENSATION",
+            "evidence": [
+              {
+                "field": "compensation",
+                "value": {
+                  "amount": 40000.0,
+                  "currency": "INR",
+                  "period": "MONTHLY",
+                  "kind": "STIPEND"
+                },
+                "jobId": "efa69c9d-7999-4a64-836a-9ad636c941d4",
+                "source": "verifiai-synthetic",
+                "sourceId": "S-backend",
+                "sourceVersion": "af14ed36dd152562c7c4ba2457d33ade1a621a67e9e8d0f66a3094262f606aa7@2026-12-01T17:44:57.646086Z",
+                "verificationStatus": "VERIFIED"
+              }
+            ]
+          },
+          {
+            "id": "claim-7",
+            "type": "REQUIREMENT_MET",
+            "text": "The recorded experience level satisfies a required check.",
+            "jobField": "experienceLevel",
+            "preferenceField": "EXPERIENCE_LEVEL",
+            "evidence": [
+              {
+                "field": "experienceLevel",
+                "value": "ENTRY_LEVEL",
+                "jobId": "efa69c9d-7999-4a64-836a-9ad636c941d4",
+                "source": "verifiai-synthetic",
+                "sourceId": "S-backend",
+                "sourceVersion": "af14ed36dd152562c7c4ba2457d33ade1a621a67e9e8d0f66a3094262f606aa7@2026-12-01T17:44:57.646086Z",
+                "verificationStatus": "VERIFIED"
+              }
+            ]
+          },
+          {
+            "id": "claim-8",
+            "type": "PREFERENCE_MATCH",
+            "text": "The recorded location matches a flexible preference.",
+            "jobField": "location",
+            "preferenceField": "LOCATION",
+            "evidence": [
+              {
+                "field": "location",
+                "value": "bengaluru",
+                "jobId": "efa69c9d-7999-4a64-836a-9ad636c941d4",
+                "source": "verifiai-synthetic",
+                "sourceId": "S-backend",
+                "sourceVersion": "af14ed36dd152562c7c4ba2457d33ade1a621a67e9e8d0f66a3094262f606aa7@2026-12-01T17:44:57.646086Z",
+                "verificationStatus": "VERIFIED"
+              }
+            ]
+          },
+          {
+            "id": "claim-9",
+            "type": "PREFERENCE_MISMATCH",
+            "text": "The recorded work mode differs from a flexible preference.",
+            "jobField": "workMode",
+            "preferenceField": "REMOTE_WORK",
+            "evidence": [
+              {
+                "field": "workMode",
+                "value": "HYBRID",
+                "jobId": "efa69c9d-7999-4a64-836a-9ad636c941d4",
+                "source": "verifiai-synthetic",
+                "sourceId": "S-backend",
+                "sourceVersion": "af14ed36dd152562c7c4ba2457d33ade1a621a67e9e8d0f66a3094262f606aa7@2026-12-01T17:44:57.646086Z",
+                "verificationStatus": "VERIFIED"
+              }
+            ]
+          },
+          {
+            "id": "claim-10",
+            "type": "SKILL_OVERLAP",
+            "text": "Listed skills overlap with your profile in java, spring boot.",
+            "jobField": "skills",
+            "preferenceField": "SKILL",
+            "evidence": [
+              {
+                "field": "skills",
+                "value": [
+                  "java",
+                  "spring boot"
+                ],
+                "jobId": "efa69c9d-7999-4a64-836a-9ad636c941d4",
+                "source": "verifiai-synthetic",
+                "sourceId": "S-backend",
+                "sourceVersion": "af14ed36dd152562c7c4ba2457d33ade1a621a67e9e8d0f66a3094262f606aa7@2026-12-01T17:44:57.646086Z",
+                "verificationStatus": "VERIFIED"
+              }
+            ]
+          }
+        ],
+        "summary": "Accepted. The required checks evaluated for this posting were satisfied."
+      },
+      {
+        "title": "Senior Backend Engineering Intern",
+        "source": "S-senior",
+        "outcome": "REJECTED",
+        "claims": [
+          {
+            "id": "claim-1",
+            "type": "REQUIREMENT_MET",
+            "text": "The recorded expiry was after the time of this run.",
+            "jobField": "expiresAt",
+            "preferenceField": null,
+            "evidence": [
+              {
+                "field": "expiresAt",
+                "value": "2026-12-31T00:00:00Z",
+                "jobId": "ca1f220d-be79-4104-87b5-3ba329c2de3c",
+                "source": "verifiai-synthetic",
+                "sourceId": "S-senior",
+                "sourceVersion": "37aa8cbc4821b2aee32400aa66dd3c23eb5049e00cd8cc701f61a16e0c1411c1@2026-12-01T17:44:57.857308Z",
+                "verificationStatus": "VERIFIED"
+              }
+            ]
+          },
+          {
+            "id": "claim-2",
+            "type": "REQUIREMENT_FAILED",
+            "text": "The recorded minimum experience fails a required check.",
+            "jobField": "minYears",
+            "preferenceField": "EXPERIENCE_LEVEL",
+            "evidence": [
+              {
+                "field": "minYears",
+                "value": 5,
+                "jobId": "ca1f220d-be79-4104-87b5-3ba329c2de3c",
+                "source": "verifiai-synthetic",
+                "sourceId": "S-senior",
+                "sourceVersion": "37aa8cbc4821b2aee32400aa66dd3c23eb5049e00cd8cc701f61a16e0c1411c1@2026-12-01T17:44:57.857308Z",
+                "verificationStatus": "VERIFIED"
+              }
+            ]
+          },
+          {
+            "id": "claim-3",
+            "type": "PREFERENCE_MATCH",
+            "text": "The recorded role matches a flexible preference.",
+            "jobField": "role",
+            "preferenceField": "ROLE",
+            "evidence": [
+              {
+                "field": "role",
+                "value": "BACKEND",
+                "jobId": "ca1f220d-be79-4104-87b5-3ba329c2de3c",
+                "source": "verifiai-synthetic",
+                "sourceId": "S-senior",
+                "sourceVersion": "37aa8cbc4821b2aee32400aa66dd3c23eb5049e00cd8cc701f61a16e0c1411c1@2026-12-01T17:44:57.857308Z",
+                "verificationStatus": "VERIFIED"
+              }
+            ]
+          },
+          {
+            "id": "claim-4",
+            "type": "REQUIREMENT_MET",
+            "text": "The recorded employment type satisfies a required check.",
+            "jobField": "employmentType",
+            "preferenceField": "EMPLOYMENT_TYPE",
+            "evidence": [
+              {
+                "field": "employmentType",
+                "value": "INTERNSHIP",
+                "jobId": "ca1f220d-be79-4104-87b5-3ba329c2de3c",
+                "source": "verifiai-synthetic",
+                "sourceId": "S-senior",
+                "sourceVersion": "37aa8cbc4821b2aee32400aa66dd3c23eb5049e00cd8cc701f61a16e0c1411c1@2026-12-01T17:44:57.857308Z",
+                "verificationStatus": "VERIFIED"
+              }
+            ]
+          },
+          {
+            "id": "claim-5",
+            "type": "PREFERENCE_MATCH",
+            "text": "The recorded company category matches a flexible preference.",
+            "jobField": "companyType",
+            "preferenceField": "COMPANY_TYPE",
+            "evidence": [
+              {
+                "field": "companyType",
+                "value": "PRODUCT",
+                "jobId": "ca1f220d-be79-4104-87b5-3ba329c2de3c",
+                "source": "verifiai-synthetic",
+                "sourceId": "S-senior",
+                "sourceVersion": "37aa8cbc4821b2aee32400aa66dd3c23eb5049e00cd8cc701f61a16e0c1411c1@2026-12-01T17:44:57.857308Z",
+                "verificationStatus": "VERIFIED"
+              }
+            ]
+          },
+          {
+            "id": "claim-6",
+            "type": "REQUIREMENT_MET",
+            "text": "Recorded compensation of INR 40000 monthly stipend meets your minimum.",
+            "jobField": "compensation",
+            "preferenceField": "COMPENSATION",
+            "evidence": [
+              {
+                "field": "compensation",
+                "value": {
+                  "amount": 40000.0,
+                  "currency": "INR",
+                  "period": "MONTHLY",
+                  "kind": "STIPEND"
+                },
+                "jobId": "ca1f220d-be79-4104-87b5-3ba329c2de3c",
+                "source": "verifiai-synthetic",
+                "sourceId": "S-senior",
+                "sourceVersion": "37aa8cbc4821b2aee32400aa66dd3c23eb5049e00cd8cc701f61a16e0c1411c1@2026-12-01T17:44:57.857308Z",
+                "verificationStatus": "VERIFIED"
+              }
+            ]
+          },
+          {
+            "id": "claim-7",
+            "type": "REQUIREMENT_FAILED",
+            "text": "The recorded experience level fails a required check.",
+            "jobField": "experienceLevel",
+            "preferenceField": "EXPERIENCE_LEVEL",
+            "evidence": [
+              {
+                "field": "experienceLevel",
+                "value": "SENIOR",
+                "jobId": "ca1f220d-be79-4104-87b5-3ba329c2de3c",
+                "source": "verifiai-synthetic",
+                "sourceId": "S-senior",
+                "sourceVersion": "37aa8cbc4821b2aee32400aa66dd3c23eb5049e00cd8cc701f61a16e0c1411c1@2026-12-01T17:44:57.857308Z",
+                "verificationStatus": "VERIFIED"
+              }
+            ]
+          },
+          {
+            "id": "claim-8",
+            "type": "PREFERENCE_MATCH",
+            "text": "The recorded location matches a flexible preference.",
+            "jobField": "location",
+            "preferenceField": "LOCATION",
+            "evidence": [
+              {
+                "field": "location",
+                "value": "bengaluru",
+                "jobId": "ca1f220d-be79-4104-87b5-3ba329c2de3c",
+                "source": "verifiai-synthetic",
+                "sourceId": "S-senior",
+                "sourceVersion": "37aa8cbc4821b2aee32400aa66dd3c23eb5049e00cd8cc701f61a16e0c1411c1@2026-12-01T17:44:57.857308Z",
+                "verificationStatus": "VERIFIED"
+              }
+            ]
+          },
+          {
+            "id": "claim-9",
+            "type": "PREFERENCE_MISMATCH",
+            "text": "The recorded work mode differs from a flexible preference.",
+            "jobField": "workMode",
+            "preferenceField": "REMOTE_WORK",
+            "evidence": [
+              {
+                "field": "workMode",
+                "value": "HYBRID",
+                "jobId": "ca1f220d-be79-4104-87b5-3ba329c2de3c",
+                "source": "verifiai-synthetic",
+                "sourceId": "S-senior",
+                "sourceVersion": "37aa8cbc4821b2aee32400aa66dd3c23eb5049e00cd8cc701f61a16e0c1411c1@2026-12-01T17:44:57.857308Z",
+                "verificationStatus": "VERIFIED"
+              }
+            ]
+          }
+        ],
+        "summary": "Rejected. At least one required check failed."
+      },
+      {
+        "title": "Backend Engineering Intern",
+        "source": "S-undisclosed",
+        "outcome": "NEEDS_VERIFICATION",
+        "claims": [
+          {
+            "id": "claim-1",
+            "type": "REQUIREMENT_MET",
+            "text": "The recorded expiry was after the time of this run.",
+            "jobField": "expiresAt",
+            "preferenceField": null,
+            "evidence": [
+              {
+                "field": "expiresAt",
+                "value": "2026-12-31T00:00:00Z",
+                "jobId": "a6131976-d71f-414a-9bd6-080a76d293de",
+                "source": "verifiai-synthetic",
+                "sourceId": "S-undisclosed",
+                "sourceVersion": "651c42f115f0136a6b5adac3ddde79a5cf190720fa6c2c1ce108f6eae604d796@2026-12-01T17:44:57.908352Z",
+                "verificationStatus": "VERIFIED"
+              }
+            ]
+          },
+          {
+            "id": "claim-2",
+            "type": "REQUIREMENT_MET",
+            "text": "The recorded minimum experience satisfies a required check.",
+            "jobField": "minYears",
+            "preferenceField": "EXPERIENCE_LEVEL",
+            "evidence": [
+              {
+                "field": "minYears",
+                "value": 0,
+                "jobId": "a6131976-d71f-414a-9bd6-080a76d293de",
+                "source": "verifiai-synthetic",
+                "sourceId": "S-undisclosed",
+                "sourceVersion": "651c42f115f0136a6b5adac3ddde79a5cf190720fa6c2c1ce108f6eae604d796@2026-12-01T17:44:57.908352Z",
+                "verificationStatus": "VERIFIED"
+              }
+            ]
+          },
+          {
+            "id": "claim-3",
+            "type": "PREFERENCE_MATCH",
+            "text": "The recorded role matches a flexible preference.",
+            "jobField": "role",
+            "preferenceField": "ROLE",
+            "evidence": [
+              {
+                "field": "role",
+                "value": "BACKEND",
+                "jobId": "a6131976-d71f-414a-9bd6-080a76d293de",
+                "source": "verifiai-synthetic",
+                "sourceId": "S-undisclosed",
+                "sourceVersion": "651c42f115f0136a6b5adac3ddde79a5cf190720fa6c2c1ce108f6eae604d796@2026-12-01T17:44:57.908352Z",
+                "verificationStatus": "VERIFIED"
+              }
+            ]
+          },
+          {
+            "id": "claim-4",
+            "type": "REQUIREMENT_MET",
+            "text": "The recorded employment type satisfies a required check.",
+            "jobField": "employmentType",
+            "preferenceField": "EMPLOYMENT_TYPE",
+            "evidence": [
+              {
+                "field": "employmentType",
+                "value": "INTERNSHIP",
+                "jobId": "a6131976-d71f-414a-9bd6-080a76d293de",
+                "source": "verifiai-synthetic",
+                "sourceId": "S-undisclosed",
+                "sourceVersion": "651c42f115f0136a6b5adac3ddde79a5cf190720fa6c2c1ce108f6eae604d796@2026-12-01T17:44:57.908352Z",
+                "verificationStatus": "VERIFIED"
+              }
+            ]
+          },
+          {
+            "id": "claim-5",
+            "type": "PREFERENCE_MATCH",
+            "text": "The recorded company category matches a flexible preference.",
+            "jobField": "companyType",
+            "preferenceField": "COMPANY_TYPE",
+            "evidence": [
+              {
+                "field": "companyType",
+                "value": "PRODUCT",
+                "jobId": "a6131976-d71f-414a-9bd6-080a76d293de",
+                "source": "verifiai-synthetic",
+                "sourceId": "S-undisclosed",
+                "sourceVersion": "651c42f115f0136a6b5adac3ddde79a5cf190720fa6c2c1ce108f6eae604d796@2026-12-01T17:44:57.908352Z",
+                "verificationStatus": "VERIFIED"
+              }
+            ]
+          },
+          {
+            "id": "claim-6",
+            "type": "NEEDS_VERIFICATION",
+            "text": "The record does not disclose compensation.",
+            "jobField": "compensation",
+            "preferenceField": "COMPENSATION",
+            "evidence": [
+              {
+                "field": "compensation",
+                "value": null,
+                "jobId": "a6131976-d71f-414a-9bd6-080a76d293de",
+                "source": "verifiai-synthetic",
+                "sourceId": "S-undisclosed",
+                "sourceVersion": "651c42f115f0136a6b5adac3ddde79a5cf190720fa6c2c1ce108f6eae604d796@2026-12-01T17:44:57.908352Z",
+                "verificationStatus": "FIELD_MISSING"
+              }
+            ]
+          },
+          {
+            "id": "claim-7",
+            "type": "REQUIREMENT_MET",
+            "text": "The recorded experience level satisfies a required check.",
+            "jobField": "experienceLevel",
+            "preferenceField": "EXPERIENCE_LEVEL",
+            "evidence": [
+              {
+                "field": "experienceLevel",
+                "value": "ENTRY_LEVEL",
+                "jobId": "a6131976-d71f-414a-9bd6-080a76d293de",
+                "source": "verifiai-synthetic",
+                "sourceId": "S-undisclosed",
+                "sourceVersion": "651c42f115f0136a6b5adac3ddde79a5cf190720fa6c2c1ce108f6eae604d796@2026-12-01T17:44:57.908352Z",
+                "verificationStatus": "VERIFIED"
+              }
+            ]
+          },
+          {
+            "id": "claim-8",
+            "type": "PREFERENCE_MATCH",
+            "text": "The recorded location matches a flexible preference.",
+            "jobField": "location",
+            "preferenceField": "LOCATION",
+            "evidence": [
+              {
+                "field": "location",
+                "value": "bengaluru",
+                "jobId": "a6131976-d71f-414a-9bd6-080a76d293de",
+                "source": "verifiai-synthetic",
+                "sourceId": "S-undisclosed",
+                "sourceVersion": "651c42f115f0136a6b5adac3ddde79a5cf190720fa6c2c1ce108f6eae604d796@2026-12-01T17:44:57.908352Z",
+                "verificationStatus": "VERIFIED"
+              }
+            ]
+          },
+          {
+            "id": "claim-9",
+            "type": "PREFERENCE_MISMATCH",
+            "text": "The recorded work mode differs from a flexible preference.",
+            "jobField": "workMode",
+            "preferenceField": "REMOTE_WORK",
+            "evidence": [
+              {
+                "field": "workMode",
+                "value": "HYBRID",
+                "jobId": "a6131976-d71f-414a-9bd6-080a76d293de",
+                "source": "verifiai-synthetic",
+                "sourceId": "S-undisclosed",
+                "sourceVersion": "651c42f115f0136a6b5adac3ddde79a5cf190720fa6c2c1ce108f6eae604d796@2026-12-01T17:44:57.908352Z",
+                "verificationStatus": "VERIFIED"
+              }
+            ]
+          }
+        ],
+        "summary": "Needs verification. One or more required checks could not be confirmed."
+      },
+      {
+        "title": "Backend Engineering Intern",
+        "source": "S-service-low",
+        "outcome": "REJECTED",
+        "claims": [
+          {
+            "id": "claim-1",
+            "type": "REQUIREMENT_MET",
+            "text": "The recorded expiry was after the time of this run.",
+            "jobField": "expiresAt",
+            "preferenceField": null,
+            "evidence": [
+              {
+                "field": "expiresAt",
+                "value": "2026-12-31T00:00:00Z",
+                "jobId": "ec7c6968-9f12-4d83-98a6-1199461b5829",
+                "source": "verifiai-synthetic",
+                "sourceId": "S-service-low",
+                "sourceVersion": "73fd9540f3517f1bdf347d6e0829a31050b48d2d4c0ae7689dd350f35b3b7530@2026-12-01T17:44:57.944352Z",
+                "verificationStatus": "VERIFIED"
+              }
+            ]
+          },
+          {
+            "id": "claim-2",
+            "type": "REQUIREMENT_MET",
+            "text": "The recorded minimum experience satisfies a required check.",
+            "jobField": "minYears",
+            "preferenceField": "EXPERIENCE_LEVEL",
+            "evidence": [
+              {
+                "field": "minYears",
+                "value": 0,
+                "jobId": "ec7c6968-9f12-4d83-98a6-1199461b5829",
+                "source": "verifiai-synthetic",
+                "sourceId": "S-service-low",
+                "sourceVersion": "73fd9540f3517f1bdf347d6e0829a31050b48d2d4c0ae7689dd350f35b3b7530@2026-12-01T17:44:57.944352Z",
+                "verificationStatus": "VERIFIED"
+              }
+            ]
+          },
+          {
+            "id": "claim-3",
+            "type": "PREFERENCE_MATCH",
+            "text": "The recorded role matches a flexible preference.",
+            "jobField": "role",
+            "preferenceField": "ROLE",
+            "evidence": [
+              {
+                "field": "role",
+                "value": "BACKEND",
+                "jobId": "ec7c6968-9f12-4d83-98a6-1199461b5829",
+                "source": "verifiai-synthetic",
+                "sourceId": "S-service-low",
+                "sourceVersion": "73fd9540f3517f1bdf347d6e0829a31050b48d2d4c0ae7689dd350f35b3b7530@2026-12-01T17:44:57.944352Z",
+                "verificationStatus": "VERIFIED"
+              }
+            ]
+          },
+          {
+            "id": "claim-4",
+            "type": "REQUIREMENT_MET",
+            "text": "The recorded employment type satisfies a required check.",
+            "jobField": "employmentType",
+            "preferenceField": "EMPLOYMENT_TYPE",
+            "evidence": [
+              {
+                "field": "employmentType",
+                "value": "INTERNSHIP",
+                "jobId": "ec7c6968-9f12-4d83-98a6-1199461b5829",
+                "source": "verifiai-synthetic",
+                "sourceId": "S-service-low",
+                "sourceVersion": "73fd9540f3517f1bdf347d6e0829a31050b48d2d4c0ae7689dd350f35b3b7530@2026-12-01T17:44:57.944352Z",
+                "verificationStatus": "VERIFIED"
+              }
+            ]
+          },
+          {
+            "id": "claim-5",
+            "type": "PREFERENCE_MISMATCH",
+            "text": "The recorded company category differs from a flexible preference.",
+            "jobField": "companyType",
+            "preferenceField": "COMPANY_TYPE",
+            "evidence": [
+              {
+                "field": "companyType",
+                "value": "SERVICE",
+                "jobId": "ec7c6968-9f12-4d83-98a6-1199461b5829",
+                "source": "verifiai-synthetic",
+                "sourceId": "S-service-low",
+                "sourceVersion": "73fd9540f3517f1bdf347d6e0829a31050b48d2d4c0ae7689dd350f35b3b7530@2026-12-01T17:44:57.944352Z",
+                "verificationStatus": "VERIFIED"
+              }
+            ]
+          },
+          {
+            "id": "claim-6",
+            "type": "REQUIREMENT_MET",
+            "text": "Recorded compensation of INR 30000 monthly stipend meets your minimum.",
+            "jobField": "compensation",
+            "preferenceField": "COMPENSATION",
+            "evidence": [
+              {
+                "field": "compensation",
+                "value": {
+                  "amount": 30000.0,
+                  "currency": "INR",
+                  "period": "MONTHLY",
+                  "kind": "STIPEND"
+                },
+                "jobId": "ec7c6968-9f12-4d83-98a6-1199461b5829",
+                "source": "verifiai-synthetic",
+                "sourceId": "S-service-low",
+                "sourceVersion": "73fd9540f3517f1bdf347d6e0829a31050b48d2d4c0ae7689dd350f35b3b7530@2026-12-01T17:44:57.944352Z",
+                "verificationStatus": "VERIFIED"
+              }
+            ]
+          },
+          {
+            "id": "claim-7",
+            "type": "REQUIREMENT_MET",
+            "text": "The recorded experience level satisfies a required check.",
+            "jobField": "experienceLevel",
+            "preferenceField": "EXPERIENCE_LEVEL",
+            "evidence": [
+              {
+                "field": "experienceLevel",
+                "value": "ENTRY_LEVEL",
+                "jobId": "ec7c6968-9f12-4d83-98a6-1199461b5829",
+                "source": "verifiai-synthetic",
+                "sourceId": "S-service-low",
+                "sourceVersion": "73fd9540f3517f1bdf347d6e0829a31050b48d2d4c0ae7689dd350f35b3b7530@2026-12-01T17:44:57.944352Z",
+                "verificationStatus": "VERIFIED"
+              }
+            ]
+          },
+          {
+            "id": "claim-8",
+            "type": "PREFERENCE_MATCH",
+            "text": "The recorded location matches a flexible preference.",
+            "jobField": "location",
+            "preferenceField": "LOCATION",
+            "evidence": [
+              {
+                "field": "location",
+                "value": "bengaluru",
+                "jobId": "ec7c6968-9f12-4d83-98a6-1199461b5829",
+                "source": "verifiai-synthetic",
+                "sourceId": "S-service-low",
+                "sourceVersion": "73fd9540f3517f1bdf347d6e0829a31050b48d2d4c0ae7689dd350f35b3b7530@2026-12-01T17:44:57.944352Z",
+                "verificationStatus": "VERIFIED"
+              }
+            ]
+          },
+          {
+            "id": "claim-9",
+            "type": "PREFERENCE_MISMATCH",
+            "text": "The recorded work mode differs from a flexible preference.",
+            "jobField": "workMode",
+            "preferenceField": "REMOTE_WORK",
+            "evidence": [
+              {
+                "field": "workMode",
+                "value": "HYBRID",
+                "jobId": "ec7c6968-9f12-4d83-98a6-1199461b5829",
+                "source": "verifiai-synthetic",
+                "sourceId": "S-service-low",
+                "sourceVersion": "73fd9540f3517f1bdf347d6e0829a31050b48d2d4c0ae7689dd350f35b3b7530@2026-12-01T17:44:57.944352Z",
+                "verificationStatus": "VERIFIED"
+              }
+            ]
+          },
+          {
+            "id": "claim-10",
+            "type": "REQUIREMENT_FAILED",
+            "text": "The recorded compensation fails a required check.",
+            "jobField": "compensation",
+            "preferenceField": "COMPANY_TYPE",
+            "evidence": [
+              {
+                "field": "compensation",
+                "value": {
+                  "amount": 30000.0,
+                  "currency": "INR",
+                  "period": "MONTHLY",
+                  "kind": "STIPEND"
+                },
+                "jobId": "ec7c6968-9f12-4d83-98a6-1199461b5829",
+                "source": "verifiai-synthetic",
+                "sourceId": "S-service-low",
+                "sourceVersion": "73fd9540f3517f1bdf347d6e0829a31050b48d2d4c0ae7689dd350f35b3b7530@2026-12-01T17:44:57.944352Z",
+                "verificationStatus": "VERIFIED"
+              },
+              {
+                "field": "companyType",
+                "value": "SERVICE",
+                "jobId": "ec7c6968-9f12-4d83-98a6-1199461b5829",
+                "source": "verifiai-synthetic",
+                "sourceId": "S-service-low",
+                "sourceVersion": "73fd9540f3517f1bdf347d6e0829a31050b48d2d4c0ae7689dd350f35b3b7530@2026-12-01T17:44:57.944352Z",
+                "verificationStatus": "VERIFIED"
+              }
+            ]
+          }
+        ],
+        "summary": "Rejected. At least one required check failed."
+      }
+    ]
+  },
+  "after": {
+    "message": "Now require Pune only.",
+    "rules": [
+      {
+        "field": "ROLE",
+        "strength": "PREFERRED",
+        "values": [
+          "BACKEND",
+          "FORWARD_DEPLOYED"
+        ],
+        "compensation": null
+      },
+      {
+        "field": "EMPLOYMENT_TYPE",
+        "strength": "REQUIRED",
+        "values": [
+          "INTERNSHIP"
+        ],
+        "compensation": null
+      },
+      {
+        "field": "COMPANY_TYPE",
+        "strength": "PREFERRED",
+        "values": [
+          "FUNDED_STARTUP",
+          "PRODUCT"
+        ],
+        "compensation": null
+      },
+      {
+        "field": "COMPENSATION",
+        "strength": "REQUIRED",
+        "values": [],
+        "compensation": {
+          "amount": 25000,
+          "currency": "INR",
+          "period": "MONTHLY",
+          "kind": "STIPEND"
+        }
+      },
+      {
+        "field": "EXPERIENCE_LEVEL",
+        "strength": "REQUIRED",
+        "values": [
+          "ENTRY_LEVEL"
+        ],
+        "compensation": null
+      },
+      {
+        "field": "REMOTE_WORK",
+        "strength": "PREFERRED",
+        "values": [
+          "REMOTE"
+        ],
+        "compensation": null
+      },
+      {
+        "field": "COMPANY_TYPE",
+        "strength": "CONDITIONAL",
+        "values": [
+          "SERVICE"
+        ],
+        "compensation": {
+          "amount": 50000,
+          "currency": "INR",
+          "period": "MONTHLY",
+          "kind": "STIPEND"
+        }
+      },
+      {
+        "field": "LOCATION",
+        "strength": "REQUIRED",
+        "values": [
+          "pune"
+        ],
+        "compensation": null
+      }
+    ],
+    "preferenceVersion": 16,
+    "recordedAt": "2026-12-01T18:36:57.549037Z",
+    "embeddingModel": "local:BAAI/bge-small-en-v1.5:384:v1",
+    "counts": {
+      "accepted": 3,
+      "needsVerification": 14,
+      "rejected": 250
+    },
+    "jobs": [
+      {
+        "title": "Forward Deployed Engineering Intern",
+        "source": "S-pune",
+        "outcome": "ACCEPTED",
+        "claims": [
+          {
+            "id": "claim-1",
+            "type": "REQUIREMENT_MET",
+            "text": "The recorded expiry was after the time of this run.",
+            "jobField": "expiresAt",
+            "preferenceField": null,
+            "evidence": [
+              {
+                "field": "expiresAt",
+                "value": "2026-12-31T00:00:00Z",
+                "jobId": "72352c62-d9aa-4378-b899-754f3a1974dc",
+                "source": "verifiai-synthetic",
+                "sourceId": "S-pune",
+                "sourceVersion": "66cb64df790c55f31abcf2b4d9f56c4a54bcc77ea71c85ddcd7bae8d036c29b4@2026-12-01T17:44:58.158943Z",
+                "verificationStatus": "VERIFIED"
+              }
+            ]
+          },
+          {
+            "id": "claim-2",
+            "type": "REQUIREMENT_MET",
+            "text": "The recorded minimum experience satisfies a required check.",
+            "jobField": "minYears",
+            "preferenceField": "EXPERIENCE_LEVEL",
+            "evidence": [
+              {
+                "field": "minYears",
+                "value": 0,
+                "jobId": "72352c62-d9aa-4378-b899-754f3a1974dc",
+                "source": "verifiai-synthetic",
+                "sourceId": "S-pune",
+                "sourceVersion": "66cb64df790c55f31abcf2b4d9f56c4a54bcc77ea71c85ddcd7bae8d036c29b4@2026-12-01T17:44:58.158943Z",
+                "verificationStatus": "VERIFIED"
+              }
+            ]
+          },
+          {
+            "id": "claim-3",
+            "type": "PREFERENCE_MATCH",
+            "text": "The recorded role matches a flexible preference.",
+            "jobField": "role",
+            "preferenceField": "ROLE",
+            "evidence": [
+              {
+                "field": "role",
+                "value": "FORWARD_DEPLOYED",
+                "jobId": "72352c62-d9aa-4378-b899-754f3a1974dc",
+                "source": "verifiai-synthetic",
+                "sourceId": "S-pune",
+                "sourceVersion": "66cb64df790c55f31abcf2b4d9f56c4a54bcc77ea71c85ddcd7bae8d036c29b4@2026-12-01T17:44:58.158943Z",
+                "verificationStatus": "VERIFIED"
+              }
+            ]
+          },
+          {
+            "id": "claim-4",
+            "type": "REQUIREMENT_MET",
+            "text": "The recorded employment type satisfies a required check.",
+            "jobField": "employmentType",
+            "preferenceField": "EMPLOYMENT_TYPE",
+            "evidence": [
+              {
+                "field": "employmentType",
+                "value": "INTERNSHIP",
+                "jobId": "72352c62-d9aa-4378-b899-754f3a1974dc",
+                "source": "verifiai-synthetic",
+                "sourceId": "S-pune",
+                "sourceVersion": "66cb64df790c55f31abcf2b4d9f56c4a54bcc77ea71c85ddcd7bae8d036c29b4@2026-12-01T17:44:58.158943Z",
+                "verificationStatus": "VERIFIED"
+              }
+            ]
+          },
+          {
+            "id": "claim-5",
+            "type": "PREFERENCE_MATCH",
+            "text": "The recorded company category matches a flexible preference.",
+            "jobField": "companyType",
+            "preferenceField": "COMPANY_TYPE",
+            "evidence": [
+              {
+                "field": "companyType",
+                "value": "PRODUCT",
+                "jobId": "72352c62-d9aa-4378-b899-754f3a1974dc",
+                "source": "verifiai-synthetic",
+                "sourceId": "S-pune",
+                "sourceVersion": "66cb64df790c55f31abcf2b4d9f56c4a54bcc77ea71c85ddcd7bae8d036c29b4@2026-12-01T17:44:58.158943Z",
+                "verificationStatus": "VERIFIED"
+              }
+            ]
+          },
+          {
+            "id": "claim-6",
+            "type": "REQUIREMENT_MET",
+            "text": "Recorded compensation of INR 40000 monthly stipend meets your minimum.",
+            "jobField": "compensation",
+            "preferenceField": "COMPENSATION",
+            "evidence": [
+              {
+                "field": "compensation",
+                "value": {
+                  "amount": 40000.0,
+                  "currency": "INR",
+                  "period": "MONTHLY",
+                  "kind": "STIPEND"
+                },
+                "jobId": "72352c62-d9aa-4378-b899-754f3a1974dc",
+                "source": "verifiai-synthetic",
+                "sourceId": "S-pune",
+                "sourceVersion": "66cb64df790c55f31abcf2b4d9f56c4a54bcc77ea71c85ddcd7bae8d036c29b4@2026-12-01T17:44:58.158943Z",
+                "verificationStatus": "VERIFIED"
+              }
+            ]
+          },
+          {
+            "id": "claim-7",
+            "type": "REQUIREMENT_MET",
+            "text": "The recorded experience level satisfies a required check.",
+            "jobField": "experienceLevel",
+            "preferenceField": "EXPERIENCE_LEVEL",
+            "evidence": [
+              {
+                "field": "experienceLevel",
+                "value": "ENTRY_LEVEL",
+                "jobId": "72352c62-d9aa-4378-b899-754f3a1974dc",
+                "source": "verifiai-synthetic",
+                "sourceId": "S-pune",
+                "sourceVersion": "66cb64df790c55f31abcf2b4d9f56c4a54bcc77ea71c85ddcd7bae8d036c29b4@2026-12-01T17:44:58.158943Z",
+                "verificationStatus": "VERIFIED"
+              }
+            ]
+          },
+          {
+            "id": "claim-8",
+            "type": "PREFERENCE_MISMATCH",
+            "text": "The recorded work mode differs from a flexible preference.",
+            "jobField": "workMode",
+            "preferenceField": "REMOTE_WORK",
+            "evidence": [
+              {
+                "field": "workMode",
+                "value": "HYBRID",
+                "jobId": "72352c62-d9aa-4378-b899-754f3a1974dc",
+                "source": "verifiai-synthetic",
+                "sourceId": "S-pune",
+                "sourceVersion": "66cb64df790c55f31abcf2b4d9f56c4a54bcc77ea71c85ddcd7bae8d036c29b4@2026-12-01T17:44:58.158943Z",
+                "verificationStatus": "VERIFIED"
+              }
+            ]
+          },
+          {
+            "id": "claim-9",
+            "type": "REQUIREMENT_MET",
+            "text": "The recorded location satisfies a required check.",
+            "jobField": "location",
+            "preferenceField": "LOCATION",
+            "evidence": [
+              {
+                "field": "location",
+                "value": "pune",
+                "jobId": "72352c62-d9aa-4378-b899-754f3a1974dc",
+                "source": "verifiai-synthetic",
+                "sourceId": "S-pune",
+                "sourceVersion": "66cb64df790c55f31abcf2b4d9f56c4a54bcc77ea71c85ddcd7bae8d036c29b4@2026-12-01T17:44:58.158943Z",
+                "verificationStatus": "VERIFIED"
+              }
+            ]
+          },
+          {
+            "id": "claim-10",
+            "type": "SKILL_OVERLAP",
+            "text": "Listed skills overlap with your profile in java, spring boot.",
+            "jobField": "skills",
+            "preferenceField": "SKILL",
+            "evidence": [
+              {
+                "field": "skills",
+                "value": [
+                  "java",
+                  "spring boot"
+                ],
+                "jobId": "72352c62-d9aa-4378-b899-754f3a1974dc",
+                "source": "verifiai-synthetic",
+                "sourceId": "S-pune",
+                "sourceVersion": "66cb64df790c55f31abcf2b4d9f56c4a54bcc77ea71c85ddcd7bae8d036c29b4@2026-12-01T17:44:58.158943Z",
+                "verificationStatus": "VERIFIED"
+              }
+            ]
+          }
+        ],
+        "summary": "Accepted. The required checks evaluated for this posting were satisfied."
+      },
+      {
+        "title": "Backend Engineering Intern",
+        "source": "S-backend",
+        "outcome": "REJECTED",
+        "claims": [
+          {
+            "id": "claim-1",
+            "type": "REQUIREMENT_MET",
+            "text": "The recorded expiry was after the time of this run.",
+            "jobField": "expiresAt",
+            "preferenceField": null,
+            "evidence": [
+              {
+                "field": "expiresAt",
+                "value": "2026-12-31T00:00:00Z",
+                "jobId": "efa69c9d-7999-4a64-836a-9ad636c941d4",
+                "source": "verifiai-synthetic",
+                "sourceId": "S-backend",
+                "sourceVersion": "af14ed36dd152562c7c4ba2457d33ade1a621a67e9e8d0f66a3094262f606aa7@2026-12-01T17:44:57.646086Z",
+                "verificationStatus": "VERIFIED"
+              }
+            ]
+          },
+          {
+            "id": "claim-2",
+            "type": "REQUIREMENT_MET",
+            "text": "The recorded minimum experience satisfies a required check.",
+            "jobField": "minYears",
+            "preferenceField": "EXPERIENCE_LEVEL",
+            "evidence": [
+              {
+                "field": "minYears",
+                "value": 0,
+                "jobId": "efa69c9d-7999-4a64-836a-9ad636c941d4",
+                "source": "verifiai-synthetic",
+                "sourceId": "S-backend",
+                "sourceVersion": "af14ed36dd152562c7c4ba2457d33ade1a621a67e9e8d0f66a3094262f606aa7@2026-12-01T17:44:57.646086Z",
+                "verificationStatus": "VERIFIED"
+              }
+            ]
+          },
+          {
+            "id": "claim-3",
+            "type": "PREFERENCE_MATCH",
+            "text": "The recorded role matches a flexible preference.",
+            "jobField": "role",
+            "preferenceField": "ROLE",
+            "evidence": [
+              {
+                "field": "role",
+                "value": "BACKEND",
+                "jobId": "efa69c9d-7999-4a64-836a-9ad636c941d4",
+                "source": "verifiai-synthetic",
+                "sourceId": "S-backend",
+                "sourceVersion": "af14ed36dd152562c7c4ba2457d33ade1a621a67e9e8d0f66a3094262f606aa7@2026-12-01T17:44:57.646086Z",
+                "verificationStatus": "VERIFIED"
+              }
+            ]
+          },
+          {
+            "id": "claim-4",
+            "type": "REQUIREMENT_MET",
+            "text": "The recorded employment type satisfies a required check.",
+            "jobField": "employmentType",
+            "preferenceField": "EMPLOYMENT_TYPE",
+            "evidence": [
+              {
+                "field": "employmentType",
+                "value": "INTERNSHIP",
+                "jobId": "efa69c9d-7999-4a64-836a-9ad636c941d4",
+                "source": "verifiai-synthetic",
+                "sourceId": "S-backend",
+                "sourceVersion": "af14ed36dd152562c7c4ba2457d33ade1a621a67e9e8d0f66a3094262f606aa7@2026-12-01T17:44:57.646086Z",
+                "verificationStatus": "VERIFIED"
+              }
+            ]
+          },
+          {
+            "id": "claim-5",
+            "type": "PREFERENCE_MATCH",
+            "text": "The recorded company category matches a flexible preference.",
+            "jobField": "companyType",
+            "preferenceField": "COMPANY_TYPE",
+            "evidence": [
+              {
+                "field": "companyType",
+                "value": "PRODUCT",
+                "jobId": "efa69c9d-7999-4a64-836a-9ad636c941d4",
+                "source": "verifiai-synthetic",
+                "sourceId": "S-backend",
+                "sourceVersion": "af14ed36dd152562c7c4ba2457d33ade1a621a67e9e8d0f66a3094262f606aa7@2026-12-01T17:44:57.646086Z",
+                "verificationStatus": "VERIFIED"
+              }
+            ]
+          },
+          {
+            "id": "claim-6",
+            "type": "REQUIREMENT_MET",
+            "text": "Recorded compensation of INR 40000 monthly stipend meets your minimum.",
+            "jobField": "compensation",
+            "preferenceField": "COMPENSATION",
+            "evidence": [
+              {
+                "field": "compensation",
+                "value": {
+                  "amount": 40000.0,
+                  "currency": "INR",
+                  "period": "MONTHLY",
+                  "kind": "STIPEND"
+                },
+                "jobId": "efa69c9d-7999-4a64-836a-9ad636c941d4",
+                "source": "verifiai-synthetic",
+                "sourceId": "S-backend",
+                "sourceVersion": "af14ed36dd152562c7c4ba2457d33ade1a621a67e9e8d0f66a3094262f606aa7@2026-12-01T17:44:57.646086Z",
+                "verificationStatus": "VERIFIED"
+              }
+            ]
+          },
+          {
+            "id": "claim-7",
+            "type": "REQUIREMENT_MET",
+            "text": "The recorded experience level satisfies a required check.",
+            "jobField": "experienceLevel",
+            "preferenceField": "EXPERIENCE_LEVEL",
+            "evidence": [
+              {
+                "field": "experienceLevel",
+                "value": "ENTRY_LEVEL",
+                "jobId": "efa69c9d-7999-4a64-836a-9ad636c941d4",
+                "source": "verifiai-synthetic",
+                "sourceId": "S-backend",
+                "sourceVersion": "af14ed36dd152562c7c4ba2457d33ade1a621a67e9e8d0f66a3094262f606aa7@2026-12-01T17:44:57.646086Z",
+                "verificationStatus": "VERIFIED"
+              }
+            ]
+          },
+          {
+            "id": "claim-8",
+            "type": "PREFERENCE_MISMATCH",
+            "text": "The recorded work mode differs from a flexible preference.",
+            "jobField": "workMode",
+            "preferenceField": "REMOTE_WORK",
+            "evidence": [
+              {
+                "field": "workMode",
+                "value": "HYBRID",
+                "jobId": "efa69c9d-7999-4a64-836a-9ad636c941d4",
+                "source": "verifiai-synthetic",
+                "sourceId": "S-backend",
+                "sourceVersion": "af14ed36dd152562c7c4ba2457d33ade1a621a67e9e8d0f66a3094262f606aa7@2026-12-01T17:44:57.646086Z",
+                "verificationStatus": "VERIFIED"
+              }
+            ]
+          },
+          {
+            "id": "claim-9",
+            "type": "REQUIREMENT_FAILED",
+            "text": "The recorded location fails a required check.",
+            "jobField": "location",
+            "preferenceField": "LOCATION",
+            "evidence": [
+              {
+                "field": "location",
+                "value": "bengaluru",
+                "jobId": "efa69c9d-7999-4a64-836a-9ad636c941d4",
+                "source": "verifiai-synthetic",
+                "sourceId": "S-backend",
+                "sourceVersion": "af14ed36dd152562c7c4ba2457d33ade1a621a67e9e8d0f66a3094262f606aa7@2026-12-01T17:44:57.646086Z",
+                "verificationStatus": "VERIFIED"
+              }
+            ]
+          }
+        ],
+        "summary": "Rejected. At least one required check failed."
+      }
+    ]
+  },
+  "benchmark": {
+    "cohort": 14,
+    "digest": "d14c385dd7e8b36462277d2053243d69d1a0bb28434780ddbefedd4fd3985437",
+    "commit": "4025d707e9d13209102d040e8823bf3293922dd5",
+    "metrics": [
+      {
+        "configuration": "KEYWORD",
+        "precisionAtK": 0.2785714285714286,
+        "recallAtK": 0.9575757575757575,
+        "ndcgAtK": 0.9440499287315071,
+        "hardViolationRate": 0.0
+      },
+      {
+        "configuration": "SEMANTIC",
+        "precisionAtK": 0.25,
+        "recallAtK": 0.8952380952380953,
+        "ndcgAtK": 0.700061449723102,
+        "hardViolationRate": 0.0
+      },
+      {
+        "configuration": "HYBRID",
+        "precisionAtK": 0.2857142857142857,
+        "recallAtK": 0.9636363636363636,
+        "ndcgAtK": 0.958122217780845,
+        "hardViolationRate": 0.0
+      },
+      {
+        "configuration": "HYBRID_IMPROVED",
+        "precisionAtK": 0.2857142857142857,
+        "recallAtK": 0.9636363636363636,
+        "ndcgAtK": 0.958122217780845,
+        "hardViolationRate": 0.0
+      },
+      {
+        "configuration": "VALIDATED",
+        "precisionAtK": 0.2857142857142857,
+        "recallAtK": 0.9636363636363636,
+        "ndcgAtK": 0.975516494789844,
+        "hardViolationRate": 0.0
+      }
+    ]
+  }
+}

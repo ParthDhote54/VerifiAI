@@ -1,0 +1,19 @@
+{
+  "isolatedProject": "verifiai-product-check",
+  "pythonOutage": {
+    "preferenceStateUnchanged": true,
+    "recommendationFailurePersisted": true
+  },
+  "postgresOutage": {
+    "basicRequestStatus": 503,
+    "browserSessionLoginStatus": 503,
+    "errorCode": "DATABASE_UNAVAILABLE",
+    "readinessStatus": "DOWN",
+    "savedDecisionUnchangedAfterRecovery": true,
+    "subsequentRecommendationSucceeded": true
+  },
+  "businessRestart": {
+    "readinessSecondsIncludingDocker": 22.13,
+    "savedDecisionUnchanged": true
+  }
+}

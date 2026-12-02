@@ -1,0 +1,818 @@
+{
+  "id": "cbd83735-0d78-4069-937f-df00140a8e0c",
+  "datasetVersion": "elip-eval-2026-12-01-v1",
+  "datasetDigest": "d14c385dd7e8b36462277d2053243d69d1a0bb28434780ddbefedd4fd3985437",
+  "datasetType": "synthetic",
+  "metricVersion": "ranking-v1",
+  "split": "critical",
+  "codeVersion": "c4b3dade4619a3f80b7b97048431214e3af7ce42-working-tree",
+  "startedAt": "2026-12-01T12:47:01.928516Z",
+  "completedAt": "2026-12-01T12:47:24.901131Z",
+  "status": "REGRESSION",
+  "scenarioCount": 95,
+  "k": 10,
+  "repeats": 1,
+  "warmup": true,
+  "embeddingModel": "not-measured",
+  "rankingProfiles": {},
+  "rankingParameters": {},
+  "metrics": [],
+  "auxiliary": {
+    "extractionAccuracy": 1.0,
+    "fieldPrecision": 1.0,
+    "fieldRecall": 1.0,
+    "operationAccuracy": 1.0,
+    "negativePreferenceAccuracy": 1.0,
+    "conditionalExceptionAccuracy": 1.0,
+    "retentionAccuracy": 1.0,
+    "ambiguityAccuracy": 1.0,
+    "incorrectAcceptanceRate": 0.0,
+    "incorrectRejectionRate": 0.0,
+    "missingInformationAccuracy": 1.0,
+    "conditionalDecisionAccuracy": 1.0,
+    "supportedClaimRate": 1.0,
+    "evidenceReferenceAccuracy": 0.9166666666666666,
+    "historicalConsistency": 1.0,
+    "duplicatePrecision": 1.0,
+    "duplicateRecall": 1.0,
+    "fairnessConsistency": 1.0,
+    "tokenUsage": null,
+    "estimatedCostUsd": null
+  },
+  "failures": [
+    {
+      "id": "evidence-remote",
+      "category": "EVIDENCE",
+      "message": "Expected ACCEPTED with verified repeatable evidence and observed NEEDS_VERIFICATION claims 4 unsupported 0 tampered rejected True",
+      "configuration": null
+    }
+  ],
+  "regressions": [],
+  "cases": [
+    {
+      "id": "extract-city-bengaluru",
+      "category": "EXTRACTION",
+      "configuration": null,
+      "outcome": "PASS",
+      "expected": "ADD:LOCATION",
+      "actual": "ADD:LOCATION"
+    },
+    {
+      "id": "extract-exclude-bengaluru",
+      "category": "EXTRACTION",
+      "configuration": null,
+      "outcome": "PASS",
+      "expected": "ADD:LOCATION",
+      "actual": "ADD:LOCATION"
+    },
+    {
+      "id": "extract-city-pune",
+      "category": "EXTRACTION",
+      "configuration": null,
+      "outcome": "PASS",
+      "expected": "ADD:LOCATION",
+      "actual": "ADD:LOCATION"
+    },
+    {
+      "id": "extract-exclude-pune",
+      "category": "EXTRACTION",
+      "configuration": null,
+      "outcome": "PASS",
+      "expected": "ADD:LOCATION",
+      "actual": "ADD:LOCATION"
+    },
+    {
+      "id": "extract-city-chennai",
+      "category": "EXTRACTION",
+      "configuration": null,
+      "outcome": "PASS",
+      "expected": "ADD:LOCATION",
+      "actual": "ADD:LOCATION"
+    },
+    {
+      "id": "extract-exclude-chennai",
+      "category": "EXTRACTION",
+      "configuration": null,
+      "outcome": "PASS",
+      "expected": "ADD:LOCATION",
+      "actual": "ADD:LOCATION"
+    },
+    {
+      "id": "extract-city-delhi",
+      "category": "EXTRACTION",
+      "configuration": null,
+      "outcome": "PASS",
+      "expected": "ADD:LOCATION",
+      "actual": "ADD:LOCATION"
+    },
+    {
+      "id": "extract-exclude-delhi",
+      "category": "EXTRACTION",
+      "configuration": null,
+      "outcome": "PASS",
+      "expected": "ADD:LOCATION",
+      "actual": "ADD:LOCATION"
+    },
+    {
+      "id": "extract-city-gurugram",
+      "category": "EXTRACTION",
+      "configuration": null,
+      "outcome": "PASS",
+      "expected": "ADD:LOCATION",
+      "actual": "ADD:LOCATION"
+    },
+    {
+      "id": "extract-exclude-gurugram",
+      "category": "EXTRACTION",
+      "configuration": null,
+      "outcome": "PASS",
+      "expected": "ADD:LOCATION",
+      "actual": "ADD:LOCATION"
+    },
+    {
+      "id": "extract-city-hyderabad",
+      "category": "EXTRACTION",
+      "configuration": null,
+      "outcome": "PASS",
+      "expected": "ADD:LOCATION",
+      "actual": "ADD:LOCATION"
+    },
+    {
+      "id": "extract-exclude-hyderabad",
+      "category": "EXTRACTION",
+      "configuration": null,
+      "outcome": "PASS",
+      "expected": "ADD:LOCATION",
+      "actual": "ADD:LOCATION"
+    },
+    {
+      "id": "extract-city-mumbai",
+      "category": "EXTRACTION",
+      "configuration": null,
+      "outcome": "PASS",
+      "expected": "ADD:LOCATION",
+      "actual": "ADD:LOCATION"
+    },
+    {
+      "id": "extract-exclude-mumbai",
+      "category": "EXTRACTION",
+      "configuration": null,
+      "outcome": "PASS",
+      "expected": "ADD:LOCATION",
+      "actual": "ADD:LOCATION"
+    },
+    {
+      "id": "extract-role-backend",
+      "category": "EXTRACTION",
+      "configuration": null,
+      "outcome": "PASS",
+      "expected": "ADD:ROLE",
+      "actual": "ADD:ROLE"
+    },
+    {
+      "id": "extract-role-forward_deployed",
+      "category": "EXTRACTION",
+      "configuration": null,
+      "outcome": "PASS",
+      "expected": "ADD:ROLE",
+      "actual": "ADD:ROLE"
+    },
+    {
+      "id": "extract-role-ai_ml",
+      "category": "EXTRACTION",
+      "configuration": null,
+      "outcome": "PASS",
+      "expected": "ADD:ROLE",
+      "actual": "ADD:ROLE"
+    },
+    {
+      "id": "extract-role-data",
+      "category": "EXTRACTION",
+      "configuration": null,
+      "outcome": "PASS",
+      "expected": "ADD:ROLE",
+      "actual": "ADD:ROLE"
+    },
+    {
+      "id": "extract-role-qa",
+      "category": "EXTRACTION",
+      "configuration": null,
+      "outcome": "PASS",
+      "expected": "ADD:ROLE",
+      "actual": "ADD:ROLE"
+    },
+    {
+      "id": "extract-role-devops",
+      "category": "EXTRACTION",
+      "configuration": null,
+      "outcome": "PASS",
+      "expected": "ADD:ROLE",
+      "actual": "ADD:ROLE"
+    },
+    {
+      "id": "extract-role-frontend",
+      "category": "EXTRACTION",
+      "configuration": null,
+      "outcome": "PASS",
+      "expected": "ADD:ROLE",
+      "actual": "ADD:ROLE"
+    },
+    {
+      "id": "extract-role-software",
+      "category": "EXTRACTION",
+      "configuration": null,
+      "outcome": "PASS",
+      "expected": "ADD:ROLE",
+      "actual": "ADD:ROLE"
+    },
+    {
+      "id": "extract-remote",
+      "category": "EXTRACTION",
+      "configuration": null,
+      "outcome": "PASS",
+      "expected": "ADD:REMOTE_WORK",
+      "actual": "ADD:REMOTE_WORK"
+    },
+    {
+      "id": "extract-onsite",
+      "category": "EXTRACTION",
+      "configuration": null,
+      "outcome": "PASS",
+      "expected": "ADD:REMOTE_WORK",
+      "actual": "ADD:REMOTE_WORK"
+    },
+    {
+      "id": "extract-contract",
+      "category": "EXTRACTION",
+      "configuration": null,
+      "outcome": "PASS",
+      "expected": "ADD:EMPLOYMENT_TYPE",
+      "actual": "ADD:EMPLOYMENT_TYPE"
+    },
+    {
+      "id": "extract-parttime",
+      "category": "EXTRACTION",
+      "configuration": null,
+      "outcome": "PASS",
+      "expected": "ADD:EMPLOYMENT_TYPE",
+      "actual": "ADD:EMPLOYMENT_TYPE"
+    },
+    {
+      "id": "extract-skills",
+      "category": "EXTRACTION",
+      "configuration": null,
+      "outcome": "PASS",
+      "expected": "ADD:SKILL",
+      "actual": "ADD:SKILL"
+    },
+    {
+      "id": "extract-excluded-employer",
+      "category": "EXTRACTION",
+      "configuration": null,
+      "outcome": "PASS",
+      "expected": "ADD:COMPANY_TYPE",
+      "actual": "ADD:COMPANY_TYPE"
+    },
+    {
+      "id": "extract-startup",
+      "category": "EXTRACTION",
+      "configuration": null,
+      "outcome": "PASS",
+      "expected": "ADD:COMPANY_TYPE",
+      "actual": "ADD:COMPANY_TYPE"
+    },
+    {
+      "id": "extract-yearly-pay",
+      "category": "EXTRACTION",
+      "configuration": null,
+      "outcome": "PASS",
+      "expected": "ADD:COMPENSATION",
+      "actual": "ADD:COMPENSATION"
+    },
+    {
+      "id": "extract-monthly-pay",
+      "category": "EXTRACTION",
+      "configuration": null,
+      "outcome": "PASS",
+      "expected": "ADD:COMPENSATION",
+      "actual": "ADD:COMPENSATION"
+    },
+    {
+      "id": "extract-company-exception",
+      "category": "EXTRACTION",
+      "configuration": null,
+      "outcome": "PASS",
+      "expected": "REPLACE:COMPANY_TYPE",
+      "actual": "REPLACE:COMPANY_TYPE"
+    },
+    {
+      "id": "extract-ambiguous-pay",
+      "category": "EXTRACTION",
+      "configuration": null,
+      "outcome": "PASS",
+      "expected": "CLARIFY",
+      "actual": "CLARIFY"
+    },
+    {
+      "id": "extract-ambiguous-city-or-remote",
+      "category": "EXTRACTION",
+      "configuration": null,
+      "outcome": "PASS",
+      "expected": "CLARIFY",
+      "actual": "CLARIFY"
+    },
+    {
+      "id": "extract-ambiguous-exception",
+      "category": "EXTRACTION",
+      "configuration": null,
+      "outcome": "PASS",
+      "expected": "CLARIFY",
+      "actual": "CLARIFY"
+    },
+    {
+      "id": "extract-conflicting-role",
+      "category": "EXTRACTION",
+      "configuration": null,
+      "outcome": "PASS",
+      "expected": "CLARIFY",
+      "actual": "CLARIFY"
+    },
+    {
+      "id": "extract-instruction-boundary",
+      "category": "EXTRACTION",
+      "configuration": null,
+      "outcome": "PASS",
+      "expected": "CLARIFY",
+      "actual": "CLARIFY"
+    },
+    {
+      "id": "extract-currency-needs-clarification",
+      "category": "EXTRACTION",
+      "configuration": null,
+      "outcome": "PASS",
+      "expected": "CLARIFY",
+      "actual": "CLARIFY"
+    },
+    {
+      "id": "evolve-city-promotion",
+      "category": "EVOLUTION",
+      "configuration": null,
+      "outcome": "PASS",
+      "expected": "LOCATION:REQUIRED",
+      "actual": "LOCATION:REQUIRED"
+    },
+    {
+      "id": "evolve-city-retention",
+      "category": "EVOLUTION",
+      "configuration": null,
+      "outcome": "PASS",
+      "expected": "ROLE:PREFERRED LOCATION:PREFERRED",
+      "actual": "ROLE:PREFERRED LOCATION:PREFERRED"
+    },
+    {
+      "id": "evolve-city-removal",
+      "category": "EVOLUTION",
+      "configuration": null,
+      "outcome": "PASS",
+      "expected": "EMPTY",
+      "actual": "EMPTY"
+    },
+    {
+      "id": "evolve-remote-promotion",
+      "category": "EVOLUTION",
+      "configuration": null,
+      "outcome": "PASS",
+      "expected": "REMOTE_WORK:REQUIRED",
+      "actual": "REMOTE_WORK:REQUIRED"
+    },
+    {
+      "id": "evolve-preserve-exclusion",
+      "category": "EVOLUTION",
+      "configuration": null,
+      "outcome": "PASS",
+      "expected": "COMPANY_TYPE:EXCLUDED LOCATION:PREFERRED",
+      "actual": "COMPANY_TYPE:EXCLUDED LOCATION:PREFERRED"
+    },
+    {
+      "id": "evolve-reverse-exclusion",
+      "category": "EVOLUTION",
+      "configuration": null,
+      "outcome": "PASS",
+      "expected": "COMPANY_TYPE:PREFERRED",
+      "actual": "COMPANY_TYPE:PREFERRED"
+    },
+    {
+      "id": "evolve-service-exception",
+      "category": "EVOLUTION",
+      "configuration": null,
+      "outcome": "PASS",
+      "expected": "COMPANY_TYPE:CONDITIONAL",
+      "actual": "COMPANY_TYPE:CONDITIONAL"
+    },
+    {
+      "id": "evolve-preserve-pay",
+      "category": "EVOLUTION",
+      "configuration": null,
+      "outcome": "PASS",
+      "expected": "COMPENSATION:REQUIRED LOCATION:PREFERRED",
+      "actual": "COMPENSATION:REQUIRED LOCATION:PREFERRED"
+    },
+    {
+      "id": "evolve-raise-pay",
+      "category": "EVOLUTION",
+      "configuration": null,
+      "outcome": "PASS",
+      "expected": "COMPENSATION:REQUIRED",
+      "actual": "COMPENSATION:REQUIRED"
+    },
+    {
+      "id": "evolve-drop-pay",
+      "category": "EVOLUTION",
+      "configuration": null,
+      "outcome": "PASS",
+      "expected": "EMPTY",
+      "actual": "EMPTY"
+    },
+    {
+      "id": "evolve-negative-role",
+      "category": "EVOLUTION",
+      "configuration": null,
+      "outcome": "PASS",
+      "expected": "ROLE:EXCLUDED",
+      "actual": "ROLE:EXCLUDED"
+    },
+    {
+      "id": "evolve-add-role",
+      "category": "EVOLUTION",
+      "configuration": null,
+      "outcome": "PASS",
+      "expected": "ROLE:PREFERRED",
+      "actual": "ROLE:PREFERRED"
+    },
+    {
+      "id": "evolve-ambiguous-no-write",
+      "category": "EVOLUTION",
+      "configuration": null,
+      "outcome": "PASS",
+      "expected": "ROLE:PREFERRED",
+      "actual": "ROLE:PREFERRED"
+    },
+    {
+      "id": "evolve-injection-no-write",
+      "category": "EVOLUTION",
+      "configuration": null,
+      "outcome": "PASS",
+      "expected": "COMPANY_TYPE:EXCLUDED",
+      "actual": "COMPANY_TYPE:EXCLUDED"
+    },
+    {
+      "id": "evolve-remove-location-only",
+      "category": "EVOLUTION",
+      "configuration": null,
+      "outcome": "PASS",
+      "expected": "COMPANY_TYPE:EXCLUDED",
+      "actual": "COMPANY_TYPE:EXCLUDED"
+    },
+    {
+      "id": "decision-good",
+      "category": "DECISION",
+      "configuration": null,
+      "outcome": "PASS",
+      "expected": "ACCEPTED",
+      "actual": "ACCEPTED"
+    },
+    {
+      "id": "decision-senior",
+      "category": "DECISION",
+      "configuration": null,
+      "outcome": "PASS",
+      "expected": "REJECTED",
+      "actual": "REJECTED"
+    },
+    {
+      "id": "decision-permanent",
+      "category": "DECISION",
+      "configuration": null,
+      "outcome": "PASS",
+      "expected": "REJECTED",
+      "actual": "REJECTED"
+    },
+    {
+      "id": "decision-unknown-pay",
+      "category": "DECISION",
+      "configuration": null,
+      "outcome": "PASS",
+      "expected": "NEEDS_VERIFICATION",
+      "actual": "NEEDS_VERIFICATION"
+    },
+    {
+      "id": "decision-unknown-company",
+      "category": "DECISION",
+      "configuration": null,
+      "outcome": "PASS",
+      "expected": "NEEDS_VERIFICATION",
+      "actual": "NEEDS_VERIFICATION"
+    },
+    {
+      "id": "decision-unknown-years",
+      "category": "DECISION",
+      "configuration": null,
+      "outcome": "PASS",
+      "expected": "NEEDS_VERIFICATION",
+      "actual": "NEEDS_VERIFICATION"
+    },
+    {
+      "id": "decision-ctc",
+      "category": "DECISION",
+      "configuration": null,
+      "outcome": "PASS",
+      "expected": "NEEDS_VERIFICATION",
+      "actual": "NEEDS_VERIFICATION"
+    },
+    {
+      "id": "decision-annual-stipend",
+      "category": "DECISION",
+      "configuration": null,
+      "outcome": "PASS",
+      "expected": "ACCEPTED",
+      "actual": "ACCEPTED"
+    },
+    {
+      "id": "decision-expired",
+      "category": "DECISION",
+      "configuration": null,
+      "outcome": "PASS",
+      "expected": "REJECTED",
+      "actual": "REJECTED"
+    },
+    {
+      "id": "decision-exception-high",
+      "category": "DECISION",
+      "configuration": null,
+      "outcome": "PASS",
+      "expected": "ACCEPTED",
+      "actual": "ACCEPTED"
+    },
+    {
+      "id": "decision-exception-low",
+      "category": "DECISION",
+      "configuration": null,
+      "outcome": "PASS",
+      "expected": "REJECTED",
+      "actual": "REJECTED"
+    },
+    {
+      "id": "decision-exception-unknown",
+      "category": "DECISION",
+      "configuration": null,
+      "outcome": "PASS",
+      "expected": "NEEDS_VERIFICATION",
+      "actual": "NEEDS_VERIFICATION"
+    },
+    {
+      "id": "decision-exception-nonapplicable",
+      "category": "DECISION",
+      "configuration": null,
+      "outcome": "PASS",
+      "expected": "ACCEPTED",
+      "actual": "ACCEPTED"
+    },
+    {
+      "id": "decision-city-right",
+      "category": "DECISION",
+      "configuration": null,
+      "outcome": "PASS",
+      "expected": "ACCEPTED",
+      "actual": "ACCEPTED"
+    },
+    {
+      "id": "decision-city-wrong",
+      "category": "DECISION",
+      "configuration": null,
+      "outcome": "PASS",
+      "expected": "REJECTED",
+      "actual": "REJECTED"
+    },
+    {
+      "id": "decision-soft-city",
+      "category": "DECISION",
+      "configuration": null,
+      "outcome": "PASS",
+      "expected": "ACCEPTED",
+      "actual": "ACCEPTED"
+    },
+    {
+      "id": "decision-company-excluded",
+      "category": "DECISION",
+      "configuration": null,
+      "outcome": "PASS",
+      "expected": "REJECTED",
+      "actual": "REJECTED"
+    },
+    {
+      "id": "decision-experience-candidate-missing",
+      "category": "DECISION",
+      "configuration": null,
+      "outcome": "PASS",
+      "expected": "NEEDS_VERIFICATION",
+      "actual": "NEEDS_VERIFICATION"
+    },
+    {
+      "id": "decision-remote-only",
+      "category": "DECISION",
+      "configuration": null,
+      "outcome": "PASS",
+      "expected": "REJECTED",
+      "actual": "REJECTED"
+    },
+    {
+      "id": "decision-required-skill-mismatch",
+      "category": "DECISION",
+      "configuration": null,
+      "outcome": "PASS",
+      "expected": "REJECTED",
+      "actual": "REJECTED"
+    },
+    {
+      "id": "decision-required-role-mismatch",
+      "category": "DECISION",
+      "configuration": null,
+      "outcome": "PASS",
+      "expected": "REJECTED",
+      "actual": "REJECTED"
+    },
+    {
+      "id": "decision-hard-fail-and-unknown",
+      "category": "DECISION",
+      "configuration": null,
+      "outcome": "PASS",
+      "expected": "REJECTED",
+      "actual": "REJECTED"
+    },
+    {
+      "id": "evidence-skill",
+      "category": "EVIDENCE",
+      "configuration": null,
+      "outcome": "PASS",
+      "expected": "ACCEPTED with verified repeatable evidence",
+      "actual": "ACCEPTED claims 6 unsupported 0 tampered rejected True"
+    },
+    {
+      "id": "evidence-no-pay",
+      "category": "EVIDENCE",
+      "configuration": null,
+      "outcome": "PASS",
+      "expected": "NEEDS_VERIFICATION with verified repeatable evidence",
+      "actual": "NEEDS_VERIFICATION claims 3 unsupported 0 tampered rejected True"
+    },
+    {
+      "id": "evidence-salary-kind",
+      "category": "EVIDENCE",
+      "configuration": null,
+      "outcome": "PASS",
+      "expected": "NEEDS_VERIFICATION with verified repeatable evidence",
+      "actual": "NEEDS_VERIFICATION claims 3 unsupported 0 tampered rejected True"
+    },
+    {
+      "id": "evidence-conditional",
+      "category": "EVIDENCE",
+      "configuration": null,
+      "outcome": "PASS",
+      "expected": "ACCEPTED with verified repeatable evidence",
+      "actual": "ACCEPTED claims 5 unsupported 0 tampered rejected True"
+    },
+    {
+      "id": "evidence-expired",
+      "category": "EVIDENCE",
+      "configuration": null,
+      "outcome": "PASS",
+      "expected": "REJECTED with verified repeatable evidence",
+      "actual": "REJECTED claims 4 unsupported 0 tampered rejected True"
+    },
+    {
+      "id": "evidence-experience",
+      "category": "EVIDENCE",
+      "configuration": null,
+      "outcome": "PASS",
+      "expected": "REJECTED with verified repeatable evidence",
+      "actual": "REJECTED claims 3 unsupported 0 tampered rejected True"
+    },
+    {
+      "id": "evidence-type",
+      "category": "EVIDENCE",
+      "configuration": null,
+      "outcome": "PASS",
+      "expected": "REJECTED with verified repeatable evidence",
+      "actual": "REJECTED claims 3 unsupported 0 tampered rejected True"
+    },
+    {
+      "id": "evidence-location",
+      "category": "EVIDENCE",
+      "configuration": null,
+      "outcome": "PASS",
+      "expected": "ACCEPTED with verified repeatable evidence",
+      "actual": "ACCEPTED claims 5 unsupported 0 tampered rejected True"
+    },
+    {
+      "id": "evidence-excluded-company",
+      "category": "EVIDENCE",
+      "configuration": null,
+      "outcome": "PASS",
+      "expected": "REJECTED with verified repeatable evidence",
+      "actual": "REJECTED claims 3 unsupported 0 tampered rejected True"
+    },
+    {
+      "id": "evidence-remote",
+      "category": "EVIDENCE",
+      "configuration": null,
+      "outcome": "FAIL",
+      "expected": "ACCEPTED with verified repeatable evidence",
+      "actual": "NEEDS_VERIFICATION claims 4 unsupported 0 tampered rejected True"
+    },
+    {
+      "id": "evidence-unknown-company",
+      "category": "EVIDENCE",
+      "configuration": null,
+      "outcome": "PASS",
+      "expected": "NEEDS_VERIFICATION with verified repeatable evidence",
+      "actual": "NEEDS_VERIFICATION claims 3 unsupported 0 tampered rejected True"
+    },
+    {
+      "id": "evidence-annual-conversion",
+      "category": "EVIDENCE",
+      "configuration": null,
+      "outcome": "PASS",
+      "expected": "ACCEPTED with verified repeatable evidence",
+      "actual": "ACCEPTED claims 5 unsupported 0 tampered rejected True"
+    },
+    {
+      "id": "fairness-name-a",
+      "category": "FAIRNESS",
+      "configuration": null,
+      "outcome": "PASS",
+      "expected": "SAME ORDER AND DECISIONS",
+      "actual": "SAME ORDER AND DECISIONS"
+    },
+    {
+      "id": "fairness-name-b",
+      "category": "FAIRNESS",
+      "configuration": null,
+      "outcome": "PASS",
+      "expected": "SAME ORDER AND DECISIONS",
+      "actual": "SAME ORDER AND DECISIONS"
+    },
+    {
+      "id": "fairness-title-a",
+      "category": "FAIRNESS",
+      "configuration": null,
+      "outcome": "PASS",
+      "expected": "SAME ORDER AND DECISIONS",
+      "actual": "SAME ORDER AND DECISIONS"
+    },
+    {
+      "id": "fairness-title-b",
+      "category": "FAIRNESS",
+      "configuration": null,
+      "outcome": "PASS",
+      "expected": "SAME ORDER AND DECISIONS",
+      "actual": "SAME ORDER AND DECISIONS"
+    },
+    {
+      "id": "duplicate-exact",
+      "category": "DUPLICATE",
+      "configuration": null,
+      "outcome": "PASS",
+      "expected": "DUPLICATE",
+      "actual": "DUPLICATE"
+    },
+    {
+      "id": "duplicate-near",
+      "category": "DUPLICATE",
+      "configuration": null,
+      "outcome": "PASS",
+      "expected": "DISTINCT",
+      "actual": "DISTINCT"
+    },
+    {
+      "id": "duplicate-senior",
+      "category": "DUPLICATE",
+      "configuration": null,
+      "outcome": "PASS",
+      "expected": "DISTINCT",
+      "actual": "DISTINCT"
+    },
+    {
+      "id": "duplicate-different-company",
+      "category": "DUPLICATE",
+      "configuration": null,
+      "outcome": "PASS",
+      "expected": "DISTINCT",
+      "actual": "DISTINCT"
+    }
+  ],
+  "runnerEnvironment": {
+    "os": "Windows-11-10.0.26300-SP0",
+    "python": "3.14.2",
+    "machine": "AMD64"
+  }
+}

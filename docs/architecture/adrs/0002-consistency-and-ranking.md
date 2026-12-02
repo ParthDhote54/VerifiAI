@@ -1,0 +1,3 @@
+# ADR 0002 · Version checks, repairable indexing and deterministic policy
+
+Candidate version checks protect concurrent updates across remote extraction. Recommendation runs persist the inputs they used and verify versioned job references before trusting a score. An indexing failure blocks the run rather than silently using stale content. Replaying the index request is safe because its key includes content hash and embedding identity. Full-text ordering and cosine ordering combine with reciprocal rank fusion, which avoids comparing raw scores with incompatible ranges. Deterministic validation controls acceptance because similarity and evidence of eligibility answer different questions.

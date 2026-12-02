@@ -1,0 +1,91 @@
+name: Verify VerifiAI
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  java:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+          cache: maven
+          cache-dependency-path: backend-spring/pom.xml
+      - run: mvn -B -ntp -f backend-spring/pom.xml verify
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.14'
+      - run: |
+          mvn -B -ntp -f backend-spring/pom.xml dependency:list -DincludeScope=runtime -DoutputFile="$RUNNER_TEMP/verifiai-maven-runtime.txt"
+          python scripts/audit_maven.py "$RUNNER_TEMP/verifiai-maven-runtime.txt"
+  python:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.14'
+      - run: python -m pip install --upgrade pip==26.3
+      - run: python -m pip install './ai-service-python[test]' ruff pip-audit
+      - run: ruff check --select E9,F63,F7,F82 ai-service-python scripts
+      - run: python scripts/run_python_tests.py
+      - run: |
+          python -c "import tomllib; from pathlib import Path; cfg=tomllib.loads(Path('ai-service-python/pyproject.toml').read_text())['project']; print(*cfg['dependencies'], *cfg['optional-dependencies']['test'], *cfg['optional-dependencies']['local-embeddings'], sep=chr(10))" > "$RUNNER_TEMP/verifiai-requirements.txt"
+          pip-audit --strict -r "$RUNNER_TEMP/verifiai-requirements.txt"
+  frontend:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    defaults:
+      run:
+        working-directory: frontend
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+      - run: npm ci
+      - run: npm run lint
+      - run: npm run test
+      - run: npm run build
+      - run: npm audit --audit-level=high
+  full-stack:
+    needs: [java, python, frontend]
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.14'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: python scripts/local_env.py
+      - run: docker compose config --quiet
+      - run: docker compose -f docker-compose.yml -f scripts/compose.test.yml up -d --build --wait
+      - run: python -m pip install './ai-service-python[test]'
+      - run: python scripts/run_python_tests.py --postgres
+      - run: python scripts/evaluate.py --split critical --publish --assert-critical --output build/critical-evaluation.json
+      - run: python scripts/evaluate.py --split held-out --publish --assert-complete --output build/held-out-evaluation.json
+      - run: python scripts/generate_catalogue.py
+      - run: python scripts/demo.py
+      - run: python scripts/full_system.py --require-evaluation
+      - run: npm ci
+        working-directory: frontend
+      - run: npx playwright install --with-deps chromium
+        working-directory: frontend
+      - run: npm run test:e2e
+        working-directory: frontend
+      - if: failure()
+        run: docker compose logs --tail=80
+      - if: always()
+        run: docker compose -f docker-compose.yml -f scripts/compose.test.yml down --volumes

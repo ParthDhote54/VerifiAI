@@ -1,0 +1,5 @@
+# Test-only mapping for native pytest against the Compose PostgreSQL service.
+services:
+  database:
+    ports:
+      - "127.0.0.1:${VERIFIAI_TEST_DB_PORT:-55487}:5432"

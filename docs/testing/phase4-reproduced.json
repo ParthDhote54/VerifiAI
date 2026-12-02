@@ -1,0 +1,103 @@
+{
+  "catalogueDate": "2026-12-01",
+  "imported": 256,
+  "importCounts": {
+    "REPLAY": 256
+  },
+  "replayCount": 256,
+  "canonicalCount": 255,
+  "duplicateEvaluated": 0,
+  "duplicateCorrect": 0,
+  "e2e": {
+    "initialAccepted": 19,
+    "needsVerification": 23,
+    "rejected": 213,
+    "puneAccepted": 3,
+    "initialPreferenceVersion": 15,
+    "punePreferenceVersion": 16,
+    "emptyAccepted": 0,
+    "embeddingModel": "local:BAAI/bge-small-en-v1.5:384:v1"
+  },
+  "k": 10,
+  "timedRepeats": 3,
+  "benchmark": [
+    {
+      "persona": "java-backend",
+      "mode": "KEYWORD",
+      "embeddingModel": "local:BAAI/bge-small-en-v1.5:384:v1",
+      "relevant": 6,
+      "precisionAtK": 0.3,
+      "recallAtK": 0.5,
+      "hardViolationRate": 0.2,
+      "acceptedViolationRate": 0.0,
+      "medianRetrievalMs": 19,
+      "medianExecutionMs": 221,
+      "medianHttpMs": 637.1
+    },
+    {
+      "persona": "java-backend",
+      "mode": "SEMANTIC",
+      "embeddingModel": "local:BAAI/bge-small-en-v1.5:384:v1",
+      "relevant": 6,
+      "precisionAtK": 0.3,
+      "recallAtK": 0.5,
+      "hardViolationRate": 0.2,
+      "acceptedViolationRate": 0.0,
+      "medianRetrievalMs": 27,
+      "medianExecutionMs": 234,
+      "medianHttpMs": 543.4
+    },
+    {
+      "persona": "java-backend",
+      "mode": "HYBRID",
+      "embeddingModel": "local:BAAI/bge-small-en-v1.5:384:v1",
+      "relevant": 6,
+      "precisionAtK": 0.5,
+      "recallAtK": 0.8333333333333334,
+      "hardViolationRate": 0.0,
+      "acceptedViolationRate": 0.0,
+      "medianRetrievalMs": 22,
+      "medianExecutionMs": 77,
+      "medianHttpMs": 284.2
+    },
+    {
+      "persona": "python-ai",
+      "mode": "KEYWORD",
+      "embeddingModel": "local:BAAI/bge-small-en-v1.5:384:v1",
+      "relevant": 8,
+      "precisionAtK": 0.3,
+      "recallAtK": 0.375,
+      "hardViolationRate": 0.7,
+      "acceptedViolationRate": 0.0,
+      "medianRetrievalMs": 19,
+      "medianExecutionMs": 290,
+      "medianHttpMs": 674.2
+    },
+    {
+      "persona": "python-ai",
+      "mode": "SEMANTIC",
+      "embeddingModel": "local:BAAI/bge-small-en-v1.5:384:v1",
+      "relevant": 8,
+      "precisionAtK": 0.6,
+      "recallAtK": 0.75,
+      "hardViolationRate": 0.4,
+      "acceptedViolationRate": 0.0,
+      "medianRetrievalMs": 40,
+      "medianExecutionMs": 227,
+      "medianHttpMs": 454.1
+    },
+    {
+      "persona": "python-ai",
+      "mode": "HYBRID",
+      "embeddingModel": "local:BAAI/bge-small-en-v1.5:384:v1",
+      "relevant": 8,
+      "precisionAtK": 0.8,
+      "recallAtK": 1.0,
+      "hardViolationRate": 0.0,
+      "acceptedViolationRate": 0.0,
+      "medianRetrievalMs": 45,
+      "medianExecutionMs": 167,
+      "medianHttpMs": 420.3
+    }
+  ]
+}

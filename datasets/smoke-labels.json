@@ -1,0 +1,2817 @@
+{
+  "asOf": "2026-12-01",
+  "personas": {
+    "java-backend": {
+      "S-backend": {
+        "relevant": true,
+        "violation": false,
+        "uncertain": false
+      },
+      "S-senior": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "S-permanent": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "S-undisclosed": {
+        "relevant": false,
+        "violation": false,
+        "uncertain": true
+      },
+      "S-service-low": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "S-service-high": {
+        "relevant": true,
+        "violation": false,
+        "uncertain": false
+      },
+      "S-service-unknown": {
+        "relevant": false,
+        "violation": false,
+        "uncertain": true
+      },
+      "S-expired": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "S-unknown-eligibility": {
+        "relevant": false,
+        "violation": false,
+        "uncertain": true
+      },
+      "S-ctc": {
+        "relevant": false,
+        "violation": false,
+        "uncertain": true
+      },
+      "S-annual-stipend": {
+        "relevant": true,
+        "violation": false,
+        "uncertain": false
+      },
+      "S-pune": {
+        "relevant": true,
+        "violation": false,
+        "uncertain": false
+      },
+      "S-ai": {
+        "relevant": false,
+        "violation": false,
+        "uncertain": false
+      },
+      "S-unknown-company": {
+        "relevant": false,
+        "violation": false,
+        "uncertain": true
+      },
+      "S-potential-copy": {
+        "relevant": true,
+        "violation": false,
+        "uncertain": false
+      },
+      "J-001": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-002": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-003": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-004": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-005": {
+        "relevant": false,
+        "violation": false,
+        "uncertain": true
+      },
+      "J-006": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-007": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-008": {
+        "relevant": false,
+        "violation": false,
+        "uncertain": true
+      },
+      "J-009": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-010": {
+        "relevant": false,
+        "violation": false,
+        "uncertain": false
+      },
+      "J-011": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-012": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-013": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-014": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-015": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-016": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-017": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-018": {
+        "relevant": false,
+        "violation": false,
+        "uncertain": true
+      },
+      "J-019": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-020": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-021": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-022": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-023": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-024": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-025": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-026": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-027": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-028": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-029": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-030": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-031": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-032": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-033": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-034": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-035": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-036": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-037": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-038": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-039": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-040": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-041": {
+        "relevant": false,
+        "violation": false,
+        "uncertain": false
+      },
+      "J-042": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-043": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-044": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-045": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-046": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-047": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-048": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-049": {
+        "relevant": false,
+        "violation": false,
+        "uncertain": true
+      },
+      "J-050": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-051": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-052": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-053": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-054": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-055": {
+        "relevant": false,
+        "violation": false,
+        "uncertain": false
+      },
+      "J-056": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-057": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-058": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-059": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-060": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-061": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-062": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-063": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-064": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-065": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-066": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-067": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-068": {
+        "relevant": false,
+        "violation": false,
+        "uncertain": true
+      },
+      "J-069": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-070": {
+        "relevant": false,
+        "violation": false,
+        "uncertain": false
+      },
+      "J-071": {
+        "relevant": false,
+        "violation": false,
+        "uncertain": true
+      },
+      "J-072": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-073": {
+        "relevant": false,
+        "violation": false,
+        "uncertain": false
+      },
+      "J-074": {
+        "relevant": true,
+        "violation": false,
+        "uncertain": false
+      },
+      "J-075": {
+        "relevant": false,
+        "violation": false,
+        "uncertain": false
+      },
+      "J-076": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-077": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-078": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-079": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-080": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-081": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-082": {
+        "relevant": false,
+        "violation": false,
+        "uncertain": true
+      },
+      "J-083": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-084": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-085": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-086": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-087": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-088": {
+        "relevant": false,
+        "violation": false,
+        "uncertain": true
+      },
+      "J-089": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-090": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-091": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-092": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-093": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-094": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-095": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-096": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-097": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-098": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-099": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-100": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-101": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-102": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-103": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-104": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-105": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-106": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-107": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-108": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-109": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-110": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-111": {
+        "relevant": false,
+        "violation": false,
+        "uncertain": true
+      },
+      "J-112": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-113": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-114": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-115": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-116": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-117": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-118": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-119": {
+        "relevant": false,
+        "violation": false,
+        "uncertain": false
+      },
+      "J-120": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-121": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-122": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-123": {
+        "relevant": false,
+        "violation": false,
+        "uncertain": true
+      },
+      "J-124": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-125": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-126": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-127": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-128": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-129": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-130": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-131": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-132": {
+        "relevant": false,
+        "violation": false,
+        "uncertain": true
+      },
+      "J-133": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-134": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-135": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-136": {
+        "relevant": false,
+        "violation": false,
+        "uncertain": false
+      },
+      "J-137": {
+        "relevant": false,
+        "violation": false,
+        "uncertain": true
+      },
+      "J-138": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-139": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-140": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-141": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-142": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-143": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-144": {
+        "relevant": false,
+        "violation": false,
+        "uncertain": true
+      },
+      "J-145": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-146": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-147": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-148": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-149": {
+        "relevant": false,
+        "violation": false,
+        "uncertain": false
+      },
+      "J-150": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-151": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-152": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-153": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-154": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-155": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-156": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-157": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-158": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-159": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-160": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-161": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-162": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-163": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-164": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-165": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-166": {
+        "relevant": false,
+        "violation": false,
+        "uncertain": false
+      },
+      "J-167": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-168": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-169": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-170": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-171": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-172": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-173": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-174": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-175": {
+        "relevant": false,
+        "violation": false,
+        "uncertain": false
+      },
+      "J-176": {
+        "relevant": false,
+        "violation": false,
+        "uncertain": true
+      },
+      "J-177": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-178": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-179": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-180": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-181": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-182": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-183": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-184": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-185": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-186": {
+        "relevant": false,
+        "violation": false,
+        "uncertain": true
+      },
+      "J-187": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-188": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-189": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-190": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-191": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-192": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-193": {
+        "relevant": false,
+        "violation": false,
+        "uncertain": true
+      },
+      "J-194": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-195": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-196": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-197": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-198": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-199": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-200": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-201": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-202": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-203": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-204": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-205": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-206": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-207": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-208": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-209": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-210": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-211": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-212": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-213": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-214": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-215": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-216": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-217": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-218": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-219": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-220": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-221": {
+        "relevant": false,
+        "violation": false,
+        "uncertain": false
+      },
+      "J-222": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-223": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-224": {
+        "relevant": false,
+        "violation": false,
+        "uncertain": true
+      },
+      "J-225": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-226": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-227": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-228": {
+        "relevant": false,
+        "violation": false,
+        "uncertain": true
+      },
+      "J-229": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-230": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-231": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-232": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-233": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-234": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-235": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-236": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-237": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-238": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-239": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-240": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      }
+    },
+    "python-ai": {
+      "S-backend": {
+        "relevant": false,
+        "violation": false,
+        "uncertain": false
+      },
+      "S-senior": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "S-permanent": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "S-undisclosed": {
+        "relevant": false,
+        "violation": false,
+        "uncertain": false
+      },
+      "S-service-low": {
+        "relevant": false,
+        "violation": false,
+        "uncertain": false
+      },
+      "S-service-high": {
+        "relevant": false,
+        "violation": false,
+        "uncertain": false
+      },
+      "S-service-unknown": {
+        "relevant": false,
+        "violation": false,
+        "uncertain": false
+      },
+      "S-expired": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "S-unknown-eligibility": {
+        "relevant": false,
+        "violation": false,
+        "uncertain": true
+      },
+      "S-ctc": {
+        "relevant": false,
+        "violation": false,
+        "uncertain": false
+      },
+      "S-annual-stipend": {
+        "relevant": false,
+        "violation": false,
+        "uncertain": false
+      },
+      "S-pune": {
+        "relevant": false,
+        "violation": false,
+        "uncertain": false
+      },
+      "S-ai": {
+        "relevant": true,
+        "violation": false,
+        "uncertain": false
+      },
+      "S-unknown-company": {
+        "relevant": false,
+        "violation": false,
+        "uncertain": false
+      },
+      "S-potential-copy": {
+        "relevant": false,
+        "violation": false,
+        "uncertain": false
+      },
+      "J-001": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-002": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-003": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-004": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-005": {
+        "relevant": false,
+        "violation": false,
+        "uncertain": false
+      },
+      "J-006": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-007": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-008": {
+        "relevant": false,
+        "violation": false,
+        "uncertain": false
+      },
+      "J-009": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-010": {
+        "relevant": false,
+        "violation": false,
+        "uncertain": false
+      },
+      "J-011": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-012": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-013": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-014": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-015": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-016": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-017": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-018": {
+        "relevant": false,
+        "violation": false,
+        "uncertain": false
+      },
+      "J-019": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-020": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-021": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-022": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-023": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-024": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-025": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-026": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-027": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-028": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-029": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-030": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-031": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-032": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-033": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-034": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-035": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-036": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-037": {
+        "relevant": false,
+        "violation": false,
+        "uncertain": false
+      },
+      "J-038": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-039": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-040": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-041": {
+        "relevant": false,
+        "violation": false,
+        "uncertain": false
+      },
+      "J-042": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-043": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-044": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-045": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-046": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-047": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-048": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-049": {
+        "relevant": false,
+        "violation": false,
+        "uncertain": false
+      },
+      "J-050": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-051": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-052": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-053": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-054": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-055": {
+        "relevant": false,
+        "violation": false,
+        "uncertain": false
+      },
+      "J-056": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-057": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-058": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-059": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-060": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-061": {
+        "relevant": false,
+        "violation": false,
+        "uncertain": false
+      },
+      "J-062": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-063": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-064": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-065": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-066": {
+        "relevant": false,
+        "violation": false,
+        "uncertain": false
+      },
+      "J-067": {
+        "relevant": true,
+        "violation": false,
+        "uncertain": false
+      },
+      "J-068": {
+        "relevant": true,
+        "violation": false,
+        "uncertain": false
+      },
+      "J-069": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-070": {
+        "relevant": false,
+        "violation": false,
+        "uncertain": false
+      },
+      "J-071": {
+        "relevant": false,
+        "violation": false,
+        "uncertain": false
+      },
+      "J-072": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-073": {
+        "relevant": false,
+        "violation": false,
+        "uncertain": false
+      },
+      "J-074": {
+        "relevant": false,
+        "violation": false,
+        "uncertain": false
+      },
+      "J-075": {
+        "relevant": true,
+        "violation": false,
+        "uncertain": false
+      },
+      "J-076": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-077": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-078": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-079": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-080": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-081": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-082": {
+        "relevant": false,
+        "violation": false,
+        "uncertain": true
+      },
+      "J-083": {
+        "relevant": true,
+        "violation": false,
+        "uncertain": false
+      },
+      "J-084": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-085": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-086": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-087": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-088": {
+        "relevant": false,
+        "violation": false,
+        "uncertain": true
+      },
+      "J-089": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-090": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-091": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-092": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-093": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-094": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-095": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-096": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-097": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-098": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-099": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-100": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-101": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-102": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-103": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-104": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-105": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-106": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-107": {
+        "relevant": true,
+        "violation": false,
+        "uncertain": false
+      },
+      "J-108": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-109": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-110": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-111": {
+        "relevant": false,
+        "violation": false,
+        "uncertain": true
+      },
+      "J-112": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-113": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-114": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-115": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-116": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-117": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-118": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-119": {
+        "relevant": false,
+        "violation": false,
+        "uncertain": false
+      },
+      "J-120": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-121": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-122": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-123": {
+        "relevant": true,
+        "violation": false,
+        "uncertain": false
+      },
+      "J-124": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-125": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-126": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-127": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-128": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-129": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-130": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-131": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-132": {
+        "relevant": false,
+        "violation": false,
+        "uncertain": true
+      },
+      "J-133": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-134": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-135": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-136": {
+        "relevant": false,
+        "violation": false,
+        "uncertain": false
+      },
+      "J-137": {
+        "relevant": false,
+        "violation": false,
+        "uncertain": false
+      },
+      "J-138": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-139": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-140": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-141": {
+        "relevant": false,
+        "violation": false,
+        "uncertain": false
+      },
+      "J-142": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-143": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-144": {
+        "relevant": false,
+        "violation": false,
+        "uncertain": true
+      },
+      "J-145": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-146": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-147": {
+        "relevant": true,
+        "violation": false,
+        "uncertain": false
+      },
+      "J-148": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-149": {
+        "relevant": false,
+        "violation": false,
+        "uncertain": false
+      },
+      "J-150": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-151": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-152": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-153": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-154": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-155": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-156": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-157": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-158": {
+        "relevant": false,
+        "violation": false,
+        "uncertain": true
+      },
+      "J-159": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-160": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-161": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-162": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-163": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-164": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-165": {
+        "relevant": false,
+        "violation": false,
+        "uncertain": false
+      },
+      "J-166": {
+        "relevant": false,
+        "violation": false,
+        "uncertain": false
+      },
+      "J-167": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-168": {
+        "relevant": false,
+        "violation": false,
+        "uncertain": false
+      },
+      "J-169": {
+        "relevant": false,
+        "violation": false,
+        "uncertain": true
+      },
+      "J-170": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-171": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-172": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-173": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-174": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-175": {
+        "relevant": false,
+        "violation": false,
+        "uncertain": false
+      },
+      "J-176": {
+        "relevant": false,
+        "violation": false,
+        "uncertain": false
+      },
+      "J-177": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-178": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-179": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-180": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-181": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-182": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-183": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-184": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-185": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-186": {
+        "relevant": false,
+        "violation": false,
+        "uncertain": true
+      },
+      "J-187": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-188": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-189": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-190": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-191": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-192": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-193": {
+        "relevant": false,
+        "violation": false,
+        "uncertain": true
+      },
+      "J-194": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-195": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-196": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-197": {
+        "relevant": false,
+        "violation": false,
+        "uncertain": false
+      },
+      "J-198": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-199": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-200": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-201": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-202": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-203": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-204": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-205": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-206": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-207": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-208": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-209": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-210": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-211": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-212": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-213": {
+        "relevant": false,
+        "violation": false,
+        "uncertain": false
+      },
+      "J-214": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-215": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-216": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-217": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-218": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-219": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-220": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-221": {
+        "relevant": false,
+        "violation": false,
+        "uncertain": false
+      },
+      "J-222": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-223": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-224": {
+        "relevant": false,
+        "violation": false,
+        "uncertain": false
+      },
+      "J-225": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-226": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-227": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-228": {
+        "relevant": false,
+        "violation": false,
+        "uncertain": false
+      },
+      "J-229": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-230": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-231": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-232": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-233": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-234": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-235": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-236": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-237": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-238": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-239": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      },
+      "J-240": {
+        "relevant": false,
+        "violation": true,
+        "uncertain": false
+      }
+    }
+  },
+  "duplicates": {
+    "S-backend": "DISTINCT",
+    "S-senior": "DISTINCT",
+    "S-permanent": "DISTINCT",
+    "S-undisclosed": "DISTINCT",
+    "S-service-low": "DISTINCT",
+    "S-service-high": "DISTINCT",
+    "S-service-unknown": "DISTINCT",
+    "S-expired": "DISTINCT",
+    "S-unknown-eligibility": "DISTINCT",
+    "S-ctc": "DISTINCT",
+    "S-annual-stipend": "DISTINCT",
+    "S-pune": "DISTINCT",
+    "S-ai": "DISTINCT",
+    "S-unknown-company": "DISTINCT",
+    "S-exact-copy": "CONFIRMED_DUPLICATE",
+    "S-potential-copy": "POTENTIAL_DUPLICATE",
+    "J-001": "DISTINCT",
+    "J-002": "DISTINCT",
+    "J-003": "DISTINCT",
+    "J-004": "DISTINCT",
+    "J-005": "DISTINCT",
+    "J-006": "DISTINCT",
+    "J-007": "DISTINCT",
+    "J-008": "DISTINCT",
+    "J-009": "DISTINCT",
+    "J-010": "DISTINCT",
+    "J-011": "DISTINCT",
+    "J-012": "DISTINCT",
+    "J-013": "DISTINCT",
+    "J-014": "DISTINCT",
+    "J-015": "DISTINCT",
+    "J-016": "DISTINCT",
+    "J-017": "DISTINCT",
+    "J-018": "DISTINCT",
+    "J-019": "DISTINCT",
+    "J-020": "DISTINCT",
+    "J-021": "DISTINCT",
+    "J-022": "DISTINCT",
+    "J-023": "DISTINCT",
+    "J-024": "DISTINCT",
+    "J-025": "DISTINCT",
+    "J-026": "DISTINCT",
+    "J-027": "DISTINCT",
+    "J-028": "DISTINCT",
+    "J-029": "DISTINCT",
+    "J-030": "DISTINCT",
+    "J-031": "DISTINCT",
+    "J-032": "DISTINCT",
+    "J-033": "DISTINCT",
+    "J-034": "DISTINCT",
+    "J-035": "DISTINCT",
+    "J-036": "DISTINCT",
+    "J-037": "DISTINCT",
+    "J-038": "DISTINCT",
+    "J-039": "DISTINCT",
+    "J-040": "DISTINCT",
+    "J-041": "DISTINCT",
+    "J-042": "DISTINCT",
+    "J-043": "DISTINCT",
+    "J-044": "DISTINCT",
+    "J-045": "DISTINCT",
+    "J-046": "DISTINCT",
+    "J-047": "DISTINCT",
+    "J-048": "DISTINCT",
+    "J-049": "DISTINCT",
+    "J-050": "DISTINCT",
+    "J-051": "DISTINCT",
+    "J-052": "DISTINCT",
+    "J-053": "DISTINCT",
+    "J-054": "DISTINCT",
+    "J-055": "DISTINCT",
+    "J-056": "DISTINCT",
+    "J-057": "DISTINCT",
+    "J-058": "DISTINCT",
+    "J-059": "DISTINCT",
+    "J-060": "DISTINCT",
+    "J-061": "DISTINCT",
+    "J-062": "DISTINCT",
+    "J-063": "DISTINCT",
+    "J-064": "DISTINCT",
+    "J-065": "DISTINCT",
+    "J-066": "DISTINCT",
+    "J-067": "DISTINCT",
+    "J-068": "DISTINCT",
+    "J-069": "DISTINCT",
+    "J-070": "DISTINCT",
+    "J-071": "DISTINCT",
+    "J-072": "DISTINCT",
+    "J-073": "DISTINCT",
+    "J-074": "DISTINCT",
+    "J-075": "DISTINCT",
+    "J-076": "DISTINCT",
+    "J-077": "DISTINCT",
+    "J-078": "DISTINCT",
+    "J-079": "DISTINCT",
+    "J-080": "DISTINCT",
+    "J-081": "DISTINCT",
+    "J-082": "DISTINCT",
+    "J-083": "DISTINCT",
+    "J-084": "DISTINCT",
+    "J-085": "DISTINCT",
+    "J-086": "DISTINCT",
+    "J-087": "DISTINCT",
+    "J-088": "DISTINCT",
+    "J-089": "DISTINCT",
+    "J-090": "DISTINCT",
+    "J-091": "DISTINCT",
+    "J-092": "DISTINCT",
+    "J-093": "DISTINCT",
+    "J-094": "DISTINCT",
+    "J-095": "DISTINCT",
+    "J-096": "DISTINCT",
+    "J-097": "DISTINCT",
+    "J-098": "DISTINCT",
+    "J-099": "DISTINCT",
+    "J-100": "DISTINCT",
+    "J-101": "DISTINCT",
+    "J-102": "DISTINCT",
+    "J-103": "DISTINCT",
+    "J-104": "DISTINCT",
+    "J-105": "DISTINCT",
+    "J-106": "DISTINCT",
+    "J-107": "DISTINCT",
+    "J-108": "DISTINCT",
+    "J-109": "DISTINCT",
+    "J-110": "DISTINCT",
+    "J-111": "DISTINCT",
+    "J-112": "DISTINCT",
+    "J-113": "DISTINCT",
+    "J-114": "DISTINCT",
+    "J-115": "DISTINCT",
+    "J-116": "DISTINCT",
+    "J-117": "DISTINCT",
+    "J-118": "DISTINCT",
+    "J-119": "DISTINCT",
+    "J-120": "DISTINCT",
+    "J-121": "DISTINCT",
+    "J-122": "DISTINCT",
+    "J-123": "DISTINCT",
+    "J-124": "DISTINCT",
+    "J-125": "DISTINCT",
+    "J-126": "DISTINCT",
+    "J-127": "DISTINCT",
+    "J-128": "DISTINCT",
+    "J-129": "DISTINCT",
+    "J-130": "DISTINCT",
+    "J-131": "DISTINCT",
+    "J-132": "DISTINCT",
+    "J-133": "DISTINCT",
+    "J-134": "DISTINCT",
+    "J-135": "DISTINCT",
+    "J-136": "DISTINCT",
+    "J-137": "DISTINCT",
+    "J-138": "DISTINCT",
+    "J-139": "DISTINCT",
+    "J-140": "DISTINCT",
+    "J-141": "DISTINCT",
+    "J-142": "DISTINCT",
+    "J-143": "DISTINCT",
+    "J-144": "DISTINCT",
+    "J-145": "DISTINCT",
+    "J-146": "DISTINCT",
+    "J-147": "DISTINCT",
+    "J-148": "DISTINCT",
+    "J-149": "DISTINCT",
+    "J-150": "DISTINCT",
+    "J-151": "DISTINCT",
+    "J-152": "DISTINCT",
+    "J-153": "DISTINCT",
+    "J-154": "DISTINCT",
+    "J-155": "DISTINCT",
+    "J-156": "DISTINCT",
+    "J-157": "DISTINCT",
+    "J-158": "DISTINCT",
+    "J-159": "DISTINCT",
+    "J-160": "DISTINCT",
+    "J-161": "DISTINCT",
+    "J-162": "DISTINCT",
+    "J-163": "DISTINCT",
+    "J-164": "DISTINCT",
+    "J-165": "DISTINCT",
+    "J-166": "DISTINCT",
+    "J-167": "DISTINCT",
+    "J-168": "DISTINCT",
+    "J-169": "DISTINCT",
+    "J-170": "DISTINCT",
+    "J-171": "DISTINCT",
+    "J-172": "DISTINCT",
+    "J-173": "DISTINCT",
+    "J-174": "DISTINCT",
+    "J-175": "DISTINCT",
+    "J-176": "DISTINCT",
+    "J-177": "DISTINCT",
+    "J-178": "DISTINCT",
+    "J-179": "DISTINCT",
+    "J-180": "DISTINCT",
+    "J-181": "DISTINCT",
+    "J-182": "DISTINCT",
+    "J-183": "DISTINCT",
+    "J-184": "DISTINCT",
+    "J-185": "DISTINCT",
+    "J-186": "DISTINCT",
+    "J-187": "DISTINCT",
+    "J-188": "DISTINCT",
+    "J-189": "DISTINCT",
+    "J-190": "DISTINCT",
+    "J-191": "DISTINCT",
+    "J-192": "DISTINCT",
+    "J-193": "DISTINCT",
+    "J-194": "DISTINCT",
+    "J-195": "DISTINCT",
+    "J-196": "DISTINCT",
+    "J-197": "DISTINCT",
+    "J-198": "DISTINCT",
+    "J-199": "DISTINCT",
+    "J-200": "DISTINCT",
+    "J-201": "DISTINCT",
+    "J-202": "DISTINCT",
+    "J-203": "DISTINCT",
+    "J-204": "DISTINCT",
+    "J-205": "DISTINCT",
+    "J-206": "DISTINCT",
+    "J-207": "DISTINCT",
+    "J-208": "DISTINCT",
+    "J-209": "DISTINCT",
+    "J-210": "DISTINCT",
+    "J-211": "DISTINCT",
+    "J-212": "DISTINCT",
+    "J-213": "DISTINCT",
+    "J-214": "DISTINCT",
+    "J-215": "DISTINCT",
+    "J-216": "DISTINCT",
+    "J-217": "DISTINCT",
+    "J-218": "DISTINCT",
+    "J-219": "DISTINCT",
+    "J-220": "DISTINCT",
+    "J-221": "DISTINCT",
+    "J-222": "DISTINCT",
+    "J-223": "DISTINCT",
+    "J-224": "DISTINCT",
+    "J-225": "DISTINCT",
+    "J-226": "DISTINCT",
+    "J-227": "DISTINCT",
+    "J-228": "DISTINCT",
+    "J-229": "DISTINCT",
+    "J-230": "DISTINCT",
+    "J-231": "DISTINCT",
+    "J-232": "DISTINCT",
+    "J-233": "DISTINCT",
+    "J-234": "DISTINCT",
+    "J-235": "DISTINCT",
+    "J-236": "DISTINCT",
+    "J-237": "DISTINCT",
+    "J-238": "DISTINCT",
+    "J-239": "DISTINCT",
+    "J-240": "DISTINCT"
+  }
+}

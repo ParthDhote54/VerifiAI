@@ -1,0 +1,54 @@
+spring:
+  application.name: verifiai-business
+  datasource:
+    url: ${VERIFIAI_DB_JDBC_URL}
+    username: ${VERIFIAI_BUSINESS_DB_USER}
+    password: ${VERIFIAI_BUSINESS_DB_PASSWORD}
+    hikari:
+      maximum-pool-size: 10
+      connection-timeout: 4000
+  flyway:
+    default-schema: business
+    schemas: business
+    create-schemas: false
+  jpa:
+    open-in-view: false
+    hibernate.ddl-auto: validate
+    properties.hibernate.default_schema: business
+  jackson.deserialization.fail-on-unknown-properties: true
+  jackson2.deserialization.fail-on-unknown-properties: true
+  http.converters.preferred-json-mapper: jackson2
+server:
+  error.include-message: never
+  tomcat.connection-timeout: 10s
+  servlet.session:
+    timeout: 30m
+    tracking-modes: cookie
+    cookie:
+      name: VERIFIAI_SESSION
+      http-only: true
+      secure: ${VERIFIAI_SECURE_COOKIE:false}
+      same-site: lax
+management:
+  endpoints.web.exposure.include: health,metrics
+  endpoint.health.probes.enabled: true
+  endpoint.health.group.readiness.include: readinessState,db
+verifiai:
+  read-only: ${VERIFIAI_READ_ONLY:false}
+  hosted: ${VERIFIAI_HOSTED:false}
+  local-basic: ${VERIFIAI_LOCAL_BASIC:true}
+  session-lifetime: ${VERIFIAI_SESSION_LIFETIME:30m}
+  allowed-origins: ${VERIFIAI_ALLOWED_ORIGINS:http://localhost:5173,http://127.0.0.1:5173,http://localhost:4173,http://127.0.0.1:4173,http://localhost:8080,http://127.0.0.1:8080}
+  operation-concurrency: ${VERIFIAI_OPERATION_CONCURRENCY:4}
+  preference-provider: ${VERIFIAI_PREFERENCE_PROVIDER:demo}
+  embedding-provider: ${VERIFIAI_EMBEDDING_PROVIDER:demo}
+  ai-url: ${VERIFIAI_AI_URL}
+  ai-token: ${VERIFIAI_AI_TOKEN}
+  candidate-password: ${VERIFIAI_CANDIDATE_PASSWORD}
+  second-candidate-password: ${VERIFIAI_SECOND_CANDIDATE_PASSWORD}
+  admin-password: ${VERIFIAI_ADMIN_PASSWORD}
+  read-timeout: ${VERIFIAI_AI_READ_TIMEOUT:25s}
+  connect-timeout: ${VERIFIAI_AI_CONNECT_TIMEOUT:2s}
+  run-deadline: ${VERIFIAI_RUN_DEADLINE:4m}
+logging:
+  structured.format.console: logstash

@@ -1,0 +1,94 @@
+{
+  "concurrency": 3,
+  "settings": {
+    "preferenceMode": "DETERMINISTIC",
+    "embeddingMode": "demo",
+    "readOnly": false
+  },
+  "experiments": [
+    {
+      "catalogueSize": 255,
+      "importedListings": 256,
+      "importMs": 3388.12,
+      "firstRunAfterIngestion": {
+        "httpMs": 1141.3021000334993,
+        "runMs": 306,
+        "retrievalMs": 10
+      },
+      "sequential": {
+        "samples": 8,
+        "errors": [],
+        "httpMs": {
+          "medianMs": 494.54,
+          "p95Ms": 1695.13
+        },
+        "runMs": {
+          "medianMs": 113.5,
+          "p95Ms": 576
+        },
+        "retrievalMs": {
+          "medianMs": 10.0,
+          "p95Ms": 18
+        }
+      },
+      "concurrent": {
+        "samples": 8,
+        "errors": [],
+        "httpMs": {
+          "medianMs": 1803.72,
+          "p95Ms": 2419.23
+        },
+        "runMs": {
+          "medianMs": 196.0,
+          "p95Ms": 622
+        },
+        "retrievalMs": {
+          "medianMs": 15.0,
+          "p95Ms": 85
+        }
+      }
+    },
+    {
+      "catalogueSize": 1000,
+      "importedListings": 745,
+      "importMs": 8133.57,
+      "firstRunAfterIngestion": {
+        "httpMs": 4443.570300005376,
+        "runMs": 596,
+        "retrievalMs": 35
+      },
+      "sequential": {
+        "samples": 8,
+        "errors": [],
+        "httpMs": {
+          "medianMs": 1856.01,
+          "p95Ms": 3856.53
+        },
+        "runMs": {
+          "medianMs": 296.5,
+          "p95Ms": 476
+        },
+        "retrievalMs": {
+          "medianMs": 20.0,
+          "p95Ms": 90
+        }
+      },
+      "concurrent": {
+        "samples": 8,
+        "errors": [],
+        "httpMs": {
+          "medianMs": 3923.82,
+          "p95Ms": 7247.46
+        },
+        "runMs": {
+          "medianMs": 703.5,
+          "p95Ms": 1394
+        },
+        "retrievalMs": {
+          "medianMs": 42.0,
+          "p95Ms": 208
+        }
+      }
+    }
+  ]
+}
